@@ -1,0 +1,15 @@
+[
+  {
+    "id": "engineering-manager-az",
+    "title": "Become an Effective Software Engineering Manager",
+    "author": "James Stanier",
+    "lang": "az",
+    "chapters": [
+      "00-giris.md",
+      "01-yeni-macera.md",
+      "03-insanlarla-unsiyyet.md",
+      "04-tekbetek-gorusler.md",
+      "05-insana-uygun-is.md"
+    ]
+  }
+]
