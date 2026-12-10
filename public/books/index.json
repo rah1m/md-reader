@@ -5,6 +5,7 @@
     "author": "James Stanier",
     "lang": "az",
     "chapters": [
+      "00-tesekkurler.md",
       "00-giris.md",
       "01-yeni-macera.md",
       "02-evvelce-ozunuzu-idare-edin.md",

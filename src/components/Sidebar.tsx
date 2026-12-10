@@ -106,7 +106,7 @@ function Toc({ doc, activeId, onNavigate }: { doc: ParsedDoc; activeId: string |
     nodes.map((n) => {
       const id = n.heading.id
       const hasKids = n.children.length > 0
-      const open = toggled.get(id) ?? (ancestors.has(id) || (depth === 0 && (!big || tree.length <= 3)))
+      const open = toggled.get(id) ?? (ancestors.has(id) || (depth === 0 && (!big || tree.length <= 6)))
       const active = id === activeId
       return (
         <li key={id}>
