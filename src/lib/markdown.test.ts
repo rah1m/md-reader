@@ -153,3 +153,17 @@ describe('anchored positions', () => {
     expect(a.offset).toBe(last - 1)
   })
 })
+
+describe('explicit chapter level', () => {
+  const book = ['# Intro', 'a', '# Part I', 'b', '## 1. One', 'c', '## 2. Two', 'd', '# Part II', 'e', '## 3. Three', 'f'].join('\n\n')
+
+  it('treats three part headings as chapters by default', () => {
+    expect(parseDocument(book).chapters).toHaveLength(3)
+  })
+
+  it('stops at every heading down to the given level', () => {
+    const doc = parseDocument(book, 'book.md', { chapterLevel: 2 })
+    const titles = doc.chapters.map((i) => doc.headings.find((h) => h.section === i)?.text)
+    expect(titles).toEqual(['Intro', 'Part I', '1. One', '2. Two', 'Part II', '3. Three'])
+  })
+})

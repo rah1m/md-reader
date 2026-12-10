@@ -7,9 +7,15 @@
     "chapters": [
       "00-giris.md",
       "01-yeni-macera.md",
+      "02-evvelce-ozunuzu-idare-edin.md",
       "03-insanlarla-unsiyyet.md",
       "04-tekbetek-gorusler.md",
-      "05-insana-uygun-is.md"
-    ]
+      "05-insana-uygun-is.md",
+      "06-ilin-en-gozel-vaxti.md",
+      "07-bize-qosulun.md",
+      "08-oyun-bitdi.md",
+      "09-dost-qazanmaq.md"
+    ],
+    "chapterLevel": 2
   }
 ]

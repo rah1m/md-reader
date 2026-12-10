@@ -21,3 +21,14 @@ describe('books', () => {
     expect(bookAssetBase('engineering-manager-az')).toBe('books/engineering-manager-az/')
   })
 })
+
+describe('manifest chapter level', () => {
+  it('keeps a valid chapterLevel and drops an invalid one', () => {
+    const [a, b] = parseManifest([
+      { id: 'a', title: 'A', chapters: ['x.md'], chapterLevel: 2 },
+      { id: 'b', title: 'B', chapters: ['x.md'], chapterLevel: 9 },
+    ])
+    expect(a.chapterLevel).toBe(2)
+    expect(b.chapterLevel).toBeUndefined()
+  })
+})

@@ -38,6 +38,7 @@ interface DocOptions {
   title?: string
   assetBase?: string
   lang?: string
+  chapterLevel?: number
 }
 
 const ACCEPT = /\.(md|markdown|mdown|mkd|txt)$/i
@@ -88,7 +89,7 @@ export default function App() {
 
   // ---------- Opening documents ----------
   const showDoc = useCallback((id: string, name: string, text: string, marks: Bookmark[], opts: DocOptions = {}) => {
-    const base = parseDocument(text, name)
+    const base = parseDocument(text, name, { chapterLevel: opts.chapterLevel })
     const parsed = opts.title ? { ...base, title: opts.title } : base
     const saved = loadPosition(id)
     setSearchOpen(false)
@@ -167,7 +168,12 @@ export default function App() {
         const marks = await saveDocument({ id, name: book.title, text })
           .then((m) => m.bookmarks)
           .catch(() => [] as Bookmark[])
-        showDoc(id, book.title, text, marks, { title: book.title, assetBase: bookAssetBase(book.id), lang: book.lang })
+        showDoc(id, book.title, text, marks, {
+          title: book.title,
+          assetBase: bookAssetBase(book.id),
+          lang: book.lang,
+          chapterLevel: book.chapterLevel,
+        })
       } catch {
         flash('Could not load this book. Check your connection and try again.')
       } finally {

@@ -1,3 +1,5 @@
+# II hissə — İnsanlarla fərdi iş
+
 ## 3. İnsanlarla ünsiyyət
 
 Mətbəxdə dayanıb axşama nə bişirəcəyinizi düşünürsünüz. Rəngarəng şəkillərlə və addım-addım təlimatlarla dolu resept kitabını vərəqləyirsiniz. Reseptlər bir növ alqoritmə bənzəyir, elə deyil? Mühiti hazırlayır, addımları izləyir və nəticəni əldə edirsiniz. Yaradıcılıq, dəqiqlik, metod və ləzzət mühəndis kimi bizim xoşumuza gəlir. Alqoritmlər barədə düşünəndə proqramlaşdırmanı ilk öyrəndiyiniz vaxt yadınıza düşür. Bu maraq əvvəldən yox idi və bir anda da yaranmadı. Vaxt keçdikcə yavaş-yavaş formalaşdı. Əvvəlcə proqramlaşdırmaya nifrət edirdiniz. Adamı hövsələdən çıxarırdı. Əksər proqramlaşdırma dillərinin təməlində duran dəyişən, metod, arqument və dövr kimi anlayışlardan baş açmırdınız. Siz nəyisə sınadıqca kompilyator anlaşılmaz xəta mesajlarını bir-birinin ardınca yağdırırdı.

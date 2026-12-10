@@ -13,11 +13,15 @@ export interface BookManifest {
   author?: string
   lang?: string
   chapters: string[]
+  /** Heading level of chapters (1–6), when the automatic choice is wrong. */
+  chapterLevel?: number
 }
+
+const isLevel = (v: unknown): v is number => Number.isInteger(v) && (v as number) >= 1 && (v as number) <= 6
 
 export function parseManifest(raw: unknown): BookManifest[] {
   if (!Array.isArray(raw)) return []
-  return raw.filter(
+  const valid = raw.filter(
     (b): b is BookManifest =>
       !!b &&
       typeof b === 'object' &&
@@ -27,6 +31,7 @@ export function parseManifest(raw: unknown): BookManifest[] {
       b.chapters.length > 0 &&
       b.chapters.every((c: unknown) => typeof c === 'string'),
   )
+  return valid.map(({ chapterLevel, ...b }) => (isLevel(chapterLevel) ? { ...b, chapterLevel } : b))
 }
 
 export function bookAssetBase(id: string): string {

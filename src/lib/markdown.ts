@@ -93,7 +93,12 @@ interface Mark {
   text: string
 }
 
-export function parseDocument(source: string, fileName = 'Untitled'): ParsedDoc {
+export interface ParseOptions {
+  /** Every heading at this level or above is a chapter; overrides the automatic choice. */
+  chapterLevel?: number
+}
+
+export function parseDocument(source: string, fileName = 'Untitled', options: ParseOptions = {}): ParsedDoc {
   let text = source.replace(/\r\n?/g, '\n').replace(/^﻿/, '')
   let frontTitle: string | undefined
   const fm = FRONT_MATTER.exec(text)
@@ -155,7 +160,9 @@ export function parseDocument(source: string, fileName = 'Untitled'): ParsedDoc 
   // chapters (a lone book title, or a couple of "Part" headings, should not be
   // the only stops for chapter navigation). Never deeper than ###.
   let splitMax = 0
-  if (marks.length) {
+  if (options.chapterLevel) {
+    splitMax = options.chapterLevel
+  } else if (marks.length) {
     const counts = [0, 0, 0, 0, 0, 0, 0]
     for (const m of marks) counts[m.level]++
     let top = 1
