@@ -1,6 +1,18 @@
 # II hissə — İnsanlarla fərdi iş
 
+_Menecerin əsas bacarıqlarından biri insanlarla birlikdə işləmək və onların vasitəsilə nəticə əldə etməkdir._
+
+_Kompüterə istədiyinizi etdirməyin çətin olduğunu düşünürdünüzsə, hələ insanlarla daha çox işləməyə başlayanda görün nə olacaq!_
+
+_Bu hissədə ünsiyyət qurmaqdan, təkbətək görüşlər keçirməkdən, insanları həvəsləndirməkdən və işlərini təqdir etməkdən danışacağıq. Əməkdaşların iş nəticələrini necə qiymətləndirməyi, insanları işə götürməyi və işdən çıxarmağı, peşəkar əlaqələrinizi genişləndirməyi də öyrənəcəksiniz._
+
+_Lazım olan API-ləri biləndə bütün bunlar xeyli asanlaşır._
+
 ## 3. İnsanlarla ünsiyyət
+
+_Ünsiyyətdə ən böyük problem tərəflərin bir-birini anladığını zənn etməsidir._
+
+➤ _George Bernard Shaw_
 
 Mətbəxdə dayanıb axşama nə bişirəcəyinizi düşünürsünüz. Rəngarəng şəkillərlə və addım-addım təlimatlarla dolu resept kitabını vərəqləyirsiniz. Reseptlər bir növ alqoritmə bənzəyir, elə deyil? Mühiti hazırlayır, addımları izləyir və nəticəni əldə edirsiniz. Yaradıcılıq, dəqiqlik, metod və ləzzət mühəndis kimi bizim xoşumuza gəlir. Alqoritmlər barədə düşünəndə proqramlaşdırmanı ilk öyrəndiyiniz vaxt yadınıza düşür. Bu maraq əvvəldən yox idi və bir anda da yaranmadı. Vaxt keçdikcə yavaş-yavaş formalaşdı. Əvvəlcə proqramlaşdırmaya nifrət edirdiniz. Adamı hövsələdən çıxarırdı. Əksər proqramlaşdırma dillərinin təməlində duran dəyişən, metod, arqument və dövr kimi anlayışlardan baş açmırdınız. Siz nəyisə sınadıqca kompilyator anlaşılmaz xəta mesajlarını bir-birinin ardınca yağdırırdı.
 
@@ -98,7 +110,7 @@ Hər mesajın fikri tam ifadə etdiyinə, müstəqil oxunanda aydın olduğuna v
 Salam
 ```
 
-#### Digər variant
+Bir də bu mesaja baxın.
 
 ```
 Salam, bu gün vaxtınız var?
@@ -155,7 +167,7 @@ Məlumatı çatdıranda qarşı tərəfin həssaslığını nəzərə almaqla ya
 Heç şifahi ünsiyyəti əla olan biri ilə işləyib sonra ondan yazı səhvləri, qrammatika xətaları və qəribə durğu işarələri ilə dolu məktub almısınız? Özünüzü necə hiss etmisiniz? Bəlkə şirkətin yeni yüksək vəzifəli rəhbəri ilə ilhamverici bir görüşdən sonra elə bir mesaj almısınız ki, sanki 1996-cı ilin AOL çatından çıxıb.
 
 ```
-ay brat 10 dəq vaxtın var? şəxsi yazdım kusura baxma lol
+ay dost 10 dəq vaxtın var? şəxsi yazdım bağışla lol
 ```
 
 Təşkilatdakı rolunuzla şifahi, yazılı və qeyri-verbal ünsiyyətdə sərgilədiyiniz davranış arasındakı uyğunsuzluq başqalarına qəribə gələ bilər. Müxtəlif platformalarda ünsiyyətinizi bir-birinə uyğunlaşdırmağa çalışın. Belə olanda insanlar həqiqətən sizinlə danışdıqlarını hiss edirlər və hər ünsiyyət münasibətinizi yaxşılaşdırmaq və etibar yaratmaq fürsətinə çevrilir.
@@ -184,9 +196,9 @@ Geribildirim verərkən iki davranışa diqqət edin.
 - _İnsana səmimi qayğı göstərin._ Onun mənafeyini düşündüyünüz və inkişaf etməsini istədiyiniz üçün danışın.
 - _Fikrinizi birbaşa deyin._ Nə düşündüyünüzü dəqiq ifadə edin. Mətləbə keçin və bir işin tələb olunan səviyyədə olmadığını düşünürsünüzsə, bunu deyin.
 
-Səmimiyyət və konkretlik əməkdaşlarla münasibətinizi möhkəmləndirir və onların inkişafına kömək edir. Bəs bunlardan yalnız biri varsa və ya heç biri yoxdursa, nə baş verir? Orijinalın 49-cu səhifəsindəki dörd hissəli diaqrama baxın.
+Səmimiyyət və konkretlik əməkdaşlarla münasibətinizi möhkəmləndirir və onların inkişafına kömək edir. Bəs bunlardan yalnız biri varsa və ya heç biri yoxdursa, nə baş verir? Aşağıdakı dörd hissəli diaqrama baxın.
 
-![](images/p0061-01.png)
+![Şaquli ox insana göstərilən qayğının, üfüqi ox isə fikri birbaşa ifadə etməyin dərəcəsini göstərir.](images/p0061-01.png)
 
 Qayğı göstərib-göstərməməyinizdən və fikrinizi birbaşa deyib-deməməyinizdən asılı olaraq dörd vəziyyət yarana bilər.
 
@@ -250,11 +262,21 @@ Baş direktor şirkətin texnologiyasına görə cavabdeh qalır, həmin sahəni
 
 #### Həvalə etmə şkalası
 
-Uğurlu həvalə etmədə tapşırığın icrası başqasına verilir və nəticəyə görə cavabdehlik sizdə qalır. Bunu yaxşı etmək bacarıq tələb edir. Orijinalın 54-cü səhifəsindəki şəkildə göstərilən şkala tapşırığı konkret bir adama hansı səviyyədə həvalə edəcəyinizi müəyyənləşdirməyə kömək edir.
+Uğurlu həvalə etmədə tapşırığın icrası başqasına verilir və nəticəyə görə cavabdehlik sizdə qalır. Bunu yaxşı etmək bacarıq tələb edir. Aşağıdakı şkala tapşırığı konkret bir adama hansı səviyyədə həvalə edəcəyinizi müəyyənləşdirməyə kömək edir.
 
 Diaqramda soldan sağa getdikcə həvalə etmə səviyyəsi artır. Tapşırığı yalnız əməkdaş heç bir istiqamətləndirmə olmadan işi gözlədiyiniz standartda görə biləndə tam həvalə etmək olar. Heç həvalə etməməklə tam həvalə etmə arasındakı mərhələlərdə ehtiyaca uyğun təlim, kouçinq, mentorluq və aralıq yoxlamalar tətbiq olunur. Nəticəyə görə cavabdeh qalmaq işin lazımınca görülməsini təmin edir, həm də əməkdaşlara öyrənib inkişaf etmək imkanı yaradır.
 
-![](images/p0066-01.png)
+![Soldan sağa tapşırığın həvalə edilmə dərəcəsi artır, birbaşa nəzarət azalır.](images/p0066-01.png)
+
+Şkaladakı mərhələlər soldan sağa belədir.
+
+1. İşi özünüz görürsünüz.
+2. Əməkdaşa işi necə görməyi göstərirsiniz.
+3. Əməkdaş işi sizin istiqamətləndirmənizlə görür.
+4. Əməkdaş işi görür, siz gedişatı tez-tez yoxlayırsınız.
+5. Əməkdaş işi görür, siz gedişatı ara-sıra yoxlayırsınız.
+6. Əməkdaş işi bitirəndə sizə xəbər verir.
+7. İşi əməkdaşa tam həvalə edirsiniz.
 
 Hər _tapşırığı_ ayrıca qiymətləndirin. Fərqli işləri fərqli üsullarla həvalə etmək lazım gəlir, çünki insanların bacarıq səviyyəsi işdən işə dəyişir. Junior mühəndisin hər addımda diqqətli istiqamətləndirməyə ehtiyacı olacağını və senior mühəndisə həmişə yalnız tapşırığı deməyin kifayət edəcəyini düşünmək düzgün deyil. Vəzifə səviyyəsindən asılı olmayaraq, heç kim hər tapşırığın mütəxəssisi deyil. Menecer kimi hər işi qiymətləndirmək və şkalada uyğun gəldiyi yerdə həvalə etmək sizin öhdənizə düşür.
 
@@ -363,8 +385,6 @@ Nə yazacağınızı müəyyənləşdirmək çətindirsə, ingiliscə adları «
 - _Planlar (Plans)._ Bundan sonra həmin məsələlərə necə yanaşacaqsınız?
 - _İnsanlar (People)._ Komanda üzvləri necədir? İşləri yaxşı gedir, yoxsa çətinlik çəkirlər? Nəyi yaxşılaşdırmaq olar?
 
-![](images/p0072-02.png)
-
 > **Problemi rezin ördəyə danışmaq**
 >
 > _The Pragmatic Programmer_ kitabında [HT00] kodundakı xətanı araşdırarkən problemi rezin ördəyə izah edən bir proqramçıdan bəhs olunur. Addımları başqasına izah etmək çox vaxt problemi özünüzün həll etməyinizə kömək edir. Qarşınızdakı cansız əşya olsa belə, bu üsul işə yarayır.
@@ -399,7 +419,3 @@ Rəhbərinizlə işləmək üçün bu üsulları sınayın və necə nəticə ve
 - _Öz rəhbərinizlə münasibəti formalaşdırmaq_. Təşəbbüs göstərin, iş nəticələrinizi müntəzəm müzakirə edin və rəhbərinizi gördüyü işdən daha çox danışmağa təşviq edin. Bununla aranızdakı münasibəti gücləndirəcək, biliklərinizi artıracaq və daha geniş miqyasda töhfə verə biləcəksiniz.
 
 Zamanla bunları təbii şəkildə tətbiq etməyə başlayacaqsınız. Bəzilərini, məsələn, işi həvalə etməyi başa düşmək asandır, ona tam yiyələnmək isə xeyli çətindir. Növbəti fəsildə indiyədək öyrəndiklərinizi tətbiq edib təkbətək görüşləri təqvimə salmağa, planlaşdırmağa və keçirməyə başlayacaqsınız. Tezliklə bu işdə peşəkarlaşacaqsınız.
-
-_Mənə kifayət qədər uzun bir ling və onu söykəmək üçün dayaq nöqtəsi verin, dünyanı yerindən tərpədim._
-
-➤ _Arximed_

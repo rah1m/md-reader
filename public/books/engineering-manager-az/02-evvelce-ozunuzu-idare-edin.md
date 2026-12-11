@@ -1,5 +1,9 @@
 ## 2. Əvvəlcə özünüzü idarə edin
 
+_Həyat doğrudan da evinizi qaydaya salandan sonra başlayır._
+
+➤ _Marie Kondo_
+
 Bu gün çox yaxşı başlamışdı. İlk həftənizi uğurla bitirdiyinizi düşünürdünüz. Komandanız və yeni rəhbərinizlə tanış olmuş, bu həftə qayıdacağınız bütün məsələlər haqqında qısa qeydlər yazmışdınız. Dünyaya nikbin baxırdınız, dünya da sanki sizə gülümsəyirdi. Sonra komandanızda başlayan bir problem canlı mühitdə bütün saytı sıradan çıxardı. Problemlə məşğul olarkən bir neçə tanışlıq görüşünü qaçırdınız, sonra nahar da edə bilmədiniz. Günortadan sonrakı görüşləri ac və gərgin keçirdiniz. Üstəlik, su butulkasını təsadüfən aşırdınız və qeyd dəftərinizin suya batmasına sanki yavaş çəkilişdə baxdınız.
 
 Şübhəyə düşürsünüz. Menecerlik elə bu qarışıqlıqdan ibarətdir? Bu vəzifəni seçməkdə düz etmisiniz? Bütün bunların arasında işlərinizi necə qaydaya salıb nəyisə tamamlaya bilərsiniz?
@@ -270,7 +274,7 @@ _09:00._ Məktublara cavab verirsiniz. Müxtəlif müzakirələrdə fikrinizi bi
 
 _09:10._ Mətbəxdə çay hazırlayarkən həmkarınızla söhbət edib nə üzərində işlədiyini öyrənirsiniz. _Məlumat toplamaq._ Komandanızın oxşar texniki problemi necə həll etdiyini deyir və bənzər yanaşmanı sınamağı təklif edirsiniz. _Qərarlara təsir göstərmək._
 
-_10:00._ Son günlər gələn CV-lərə baxmaq üçün görüşə qatılırsınız. İlk müsahibəyə kimi çağıracağınızı seçirsiniz. _Qərar vermək._ Yerli universitetlərdə bir neçə aya çoxlu tələbənin məzun olacağını nəzərə alıb texnologiya direktoruna vakansiyanı daha az təcrübəli namizədlər üçün də açmağı təklif edirsiniz. _Qərarlara təsir göstərmək._
+_10:00._ Son günlər gələn CV-lərə baxmaq üçün görüşə qatılırsınız. İlk müsahibəyə hansı namizədləri çağıracağınıza qərar verirsiniz. _Qərar vermək._ Yerli universitetlərdə bir neçə aya çoxlu tələbənin məzun olacağını nəzərə alıb texnologiya direktoruna vakansiyanı daha az təcrübəli namizədlər üçün də açmağı təklif edirsiniz. _Qərarlara təsir göstərmək._
 
 _11:00._ Bir əməkdaşla təkbətək görüşürsünüz. Onun qərarlarını sərbəst verməsinə kömək edəcək suallar verirsiniz. _Qərarlara təsir göstərmək._ Keçən həftə nə üzərində işlədiyini və problemləri necə həll etdiyini öyrənirsiniz. _Məlumat toplamaq._ Növbəti işi necə görə biləcəyiniz barədə fikirlərinizi bölüşürsünüz. _Qərarlara təsir göstərmək._
 
@@ -280,7 +284,7 @@ _12:30._ İstirahət zonasında komandası keçən həftə yeni funksiya buraxan
 
 _13:00._ Məktublara və mesajlara baxırsınız. Həm _məlumat toplayır_, həm də _qərarlara təsir göstərirsiniz_. Bir işi komandanızın iş siyahısına əlavə edib-etməməyə qərar verməlisiniz. Funksiyanı üzbəüz müzakirə etməyə ehtiyac görüb günün sonrakı saatlarına görüş təyin edirsiniz.
 
-_15:00._ Görüşdə məhsul sahibi bu işin sizin məhsulu necə daha cəlbedici edə biləcəyini izah edir. Bilirsiniz ki, komandanız onu başqa komandaların da istifadə edə biləcəyi şəkildə hazırlamaq üçün texniki təcrübəyə malikdir. Öz komandanızla yanaşı başqalarına da fayda verməyin yaxşı örnək olduğunu düşünür və işi götürməyə qərar verirsiniz. _Qərar vermək_ və _örnək olmaq_.
+_15:00._ Görüşdə məhsul sahibi bu işin sizin məhsulu necə daha cəlbedici edə biləcəyini izah edir. Bilirsiniz ki, komandanız onu başqa komandaların da istifadə edə biləcəyi şəkildə hazırlamaq üçün texniki təcrübəyə malikdir. Öz komandanızla yanaşı başqalarına da fayda verməyin yaxşı örnək olduğunu düşünür və məhsul sahibi ilə birlikdə işi üzərinizə götürməyə qərar verirsiniz. _Qərar vermək_ və _örnək olmaq_.
 
 _16:30._ Son saatları sakitlikdə tapşırıq siyahısındakı işlərə ayırırsınız. Onlardan biri son layihəniz barədə texniki təqdimat hazırlamaqdır (_örnək olmaq_). Günün sonunda e-poçta baxır (_məlumat toplamaq_), bir neçə pull request-i nəzərdən keçirir (_qərar vermək_) və backend kanalında loqların mərkəzləşdirilməsi üzrə yaxşı təcrübələr haqqında müzakirəyə qatılırsınız (_qərarlara təsir göstərmək_).
 

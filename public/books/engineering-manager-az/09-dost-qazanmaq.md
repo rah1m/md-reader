@@ -1,5 +1,9 @@
 ## 9. Dost qazanmaq və insanlara təsir etmək
 
+> Xeyirxahlığın artığı olmaz.
+>
+> — Francis Bacon
+
 Qəhvə aparatının fincanınızı yavaş-yavaş doldurmasını gözləyirsiniz.
 
 «Hər şey qaydasındadır?»
@@ -120,7 +124,7 @@ Ağlınıza kim gəldi? Bəlkə siyahıya onlardan başlamalısınız.
 
 Tövsiyə olunan adamlarla tanış deyilsinizsə, özünüzü e-poçtla təqdim edə bilərsiniz. Gözlənilmədən yazmaqdan çəkinməyin. Sonuncu dəfə bir həmkarınız sizə nəzakətlə özünü təqdim edəndə buna mənfi reaksiya vermisiniz? Ümid edirəm, heç vaxt. Olubsa, yəqin maraqlı əhvalatdır.
 
-Orijinalın 173-cü səhifəsində siyahınızdakı insanlara göndərə biləcəyiniz məktub nümunəsi var. Sualları maraqlandığınız aktual məsələlərə uyğun dəyişin. Məsələn, bunları soruşa bilərsiniz.
+Aşağıdakı məktub nümunəsini siyahınızdakı insanlara göndərə bilərsiniz. Sualları maraqlandığınız aktual məsələlərə uyğun dəyişin. Məsələn, bunları soruşa bilərsiniz.
 
 - Komandanızın son layihəsi barədə nə düşünürlər?
 - Ən çox bəyəndikləri funksiya və ya son təkmilləşdirmə hansıdır?
@@ -134,7 +138,7 @@ Yeni insanlarla tanışlıq həm həyəcanlı, həm də əyləncəli ola bilər.
 
 Salam,
 
-Mən X, Y mühəndislik komandasının rəhbəriyəm. Hazırda Z üzərində işləyirik.
+Qəfil yazdığım üçün üzrlü sayın. Mən X, Y mühəndislik komandasının rəhbəriyəm. Hazırda Z üzərində işləyirik.
 
 Mühəndislik komandası ilə şirkətin digər hissələri arasında əlaqəni gücləndirmək üçün həmkarlarla müntəzəm söhbətlərə başlayıram. Kömək edə və ya müzakirə edə biləcəyim bir məsələ varsa, öyrənmək istərdim.
 
@@ -145,7 +149,7 @@ Söhbətə başlamaq üçün bir neçə sualım var.
 - Ümumilikdə nəyi daha yaxşı edə bilərik?
 - Fikrimin faydalı ola biləcəyi layihə və ya müzakirə varmı?
 
-Hazırda paylaşmaq istədiyiniz bir məsələ yoxdursa, cavab yazmağınıza ehtiyac yoxdur.
+Cavab yazmasanız, eybi yoxdur. Düşünəcəyəm ki, hazırda hər şey qaydasındadır.
 
 Hörmətlə,  
 Bu kitabın ağıllı oxucusu
@@ -183,7 +187,7 @@ Mentorluğu _münasibət_ adlandırırıq, çünki mentor öyrənənin karyeras�
 
 Yəqin ki, mentor kimi öyrədə biləcəyiniz bacarıqlarınız artıq var.
 
-- Əvvəllər fərdi mütəxəssis kimi işləmisinizsə, junior mühəndisə öyrədə biləcəyiniz bir sıra bacarığınız var.
+- Əvvəllər fərdi mütəxəssis kimi işləmisinizsə, işə yeni başlayan mühəndisə öyrədə biləcəyiniz bir sıra bacarığınız var.
 - Bu kitabda yeni menecerə mentorluq etmək üçün faydalı olan xeyli bacarıq öyrənmisiniz.
 - Təcrübəli natiq, yazı müəllifi və ya açıq mənbəli layihələrə töhfə verən biri kimi başqa faydalı bacarıqlarınız da ola bilər.
 
@@ -208,15 +212,6 @@ Mentorluq münasibətinə öyrənmək istəyən adamın təşəbbüs göstərmə
 
 Şirkətdə mentorluq azdırsa, bunu həmkarlar arasında qısa sorğu ilə öyrənə və ilk addımı özünüz ata bilərsiniz.
 
-#### Mentorluq razılaşması qurmaq
-
-Departamentdə uyğun insanlar tanış olduqdan sonra mentor və öyrənən bu münasibətdən nə gözlədiklərini əvvəlcədən aydınlaşdırmalıdırlar. Bunu _Təkbətək görüşlər_ fəslindəki gözləntiləri razılaşdırmaq məşqinə bənzər şəkildə edə bilərsiniz.
-
-İlk görüşdən əvvəl aşağıdakı məsələləri düşünün [Cam19]. Birgə işləmək üçün ortaq sənəd aça bilərsiniz.
-
-- _Vaxt._ Münasibət nə vaxt başlayır və bitir? Yoxsa müddətsizdir? Nə qədər tez-tez və harada görüşəcəksiniz? Ayrıca otaqda rəsmi görüş olacaq, yoxsa qəhvə və ya nahar zamanı söhbət?
-- _Çeviklik._ Öyrənən istənilən vaxt, istənilən kanaldan mentora müraciət edə bilərmi? Məsələn, üzbəüz və ya videozənglə? Yoxsa məsələləri həftəlik görüşə toplamaq daha uyğundur?
-
 #### İndi siz sınayın — Mentorluq cədvəli yaradın
 
 Departamentdə mentorluq mədəniyyətini başlada bilərsiniz. Bunun üçün hər adamın bir sətir məlumat yazması kifayətdir.
@@ -234,8 +229,14 @@ Hər sətirdə bu məlumatlar olsun.
 
 Cədvəli paylaşanda iştirakın könüllü olduğunu və həm mentorun, həm də öyrənənin hansı faydaları görə biləcəyini izah edin. Sınayın. Bəlkə qısa müddətdə həm özünüzə mentor tapdınız, həm də başqa birinə mentor oldunuz.
 
-Mentorluq razılaşmasının qalan məsələləri bunlardır.
+#### Mentorluq razılaşması qurmaq
 
+Departamentdə uyğun insanlar tanış olduqdan sonra mentor və öyrənən bu münasibətdən nə gözlədiklərini əvvəlcədən aydınlaşdırmalıdırlar. Bunu _Təkbətək görüşlər_ fəslindəki gözləntiləri razılaşdırmaq məşqinə bənzər şəkildə edə bilərsiniz.
+
+İlk görüşdən əvvəl aşağıdakı məsələləri düşünün [Cam19]. Birgə işləmək üçün ortaq sənəd aça bilərsiniz.
+
+- _Vaxt._ Münasibət nə vaxt başlayır və bitir? Yoxsa müddətsizdir? Nə qədər tez-tez və harada görüşəcəksiniz? Ayrıca otaqda rəsmi görüş olacaq, yoxsa qəhvə və ya nahar zamanı söhbət?
+- _Çeviklik._ Öyrənən istənilən vaxt, istənilən kanaldan mentora müraciət edə bilərmi? Məsələn, üzbəüz və ya videozənglə? Yoxsa məsələləri həftəlik görüşə toplamaq daha uyğundur?
 - _Məxfilik._ Başqa cür razılaşmadığınız müddətdə görüşün məzmunu məxfi qalsın. Məxfi saymadığınız xüsusi məsələlər varsa, öncədən deyin.
 - _Sərhədlər._ Mentor adətən öyrənənin rəhbəri deyil. Münasibətin sərhədlərini aydınlaşdırın. Məsələn, öyrənən bir işi vaxtında bitirmək təzyiqi altındadırsa, həmin işi tamamlamaq mentorun məsuliyyəti deyil. Münasibətin hansı dəstəyi, məsələn, müəyyən bacarıqları öyrənməyi və müzakirə etməyi əhatə etdiyini razılaşdırın.
 - _Nəzərdən keçirmək və qiymətləndirmək._ Müddət əvvəlcədən müəyyən edilibsə, sonda münasibətə necə baxacağınızı və davam edib-etməyəcəyinə necə qərar verəcəyinizi danışın. Müddətsizdirsə, bir-birinizə rəy vermək üçün yenə ayrıca vaxt təyin edin.
@@ -269,7 +270,7 @@ Sınayanda nə qədər faydalı olduğuna təəccüblənəcəksiniz. Müəyyən 
 Kouçinq planlı bir söhbətdirsə, danışmaq üçün xüsusi üsul varmı? Bəli və onu başa düşmək asandır. Söhbətin iki fərqli üsuluna baxın [Dow14].
 
 - _Birbaşa istiqamət vermək._ Adama nə etməli olduğunu deyirsiniz. Bu, həll yolunu ona göstərdiyiniz «itələmə» üsuludur.
-- _Qarşı tərəfin marağını izləmək._ Əsasən anlamaq üçün dinləyir, dediklərini düşünür və qısa şəkildə geri ifadə edirsiniz. Bu, insanı öz həllinə gətirən «çəkmə» üsuludur.
+- _Qarşı tərəfin marağını izləmək._ Qarşı tərəfi anlamaq üçün dinləyir və dediklərini öz sözlərinizlə qısaca təkrarlayırsınız. Bu, insanı öz həllinə gətirən «çəkmə» üsuludur.
 
 Kouçinq söhbətində hər iki üsulu yadda saxlayın və lazım gəldikcə tətbiq edin.
 
@@ -305,13 +306,13 @@ Həlli bilsəniz və çox təcrübəli mühəndis olsanız belə, kouçinq məş
 
 **Siz** «Bəs çətinlik nədədir?»
 
-**Əməkdaş** «Məlumatı MySQL-də saxlamaq istəyirdik. Məlumat çoxdur, ona görə oxuma gec olacaq. Hər dəfə bütün sətirlərə baxmalı olacağıq».
+**Əməkdaş** «Məlumatı MySQL-də saxlamaq istəyirdik. Məlumat çoxdur, ona görə məlumatı oxumaq çox vaxt aparacaq. Hər dəfə bütün sətirlərə baxmalı olacağıq».
 
 Bu nöqtədə həlli dəqiq bilə bilərsiniz. Fikir buludunu yenə onlara qaytarın.
 
 **Siz** «Maraqlıdır. Daha əvvəl buna bənzər saxlama problemi həll etmişik?»
 
-**Əməkdaş** «Bir neçə il əvvəl Alice-in komandası bildirişləri saxlayanda, deyəsən, onlar da əlaqəli verilənlər bazasından istifadə edə bilmirdilər».
+**Əməkdaş** «Bir neçə il əvvəl Alice-in komandası bildirişləri saxlayanda, deyəsən, onlar da relyasion verilənlər bazasından istifadə edə bilmirdilər».
 
 **Siz** «Həmin layihə uğurlu olmuşdu. Nədən istifadə etdiklərini bilirsiniz?»
 
@@ -349,7 +350,7 @@ Kouçinq uzun müddət davam edə və ya konkret bir problemin həlli üçün t�
 GROW modelini yadda saxlamaq söhbət yayınanda onu yenidən mövzuya gətirməyə kömək edir. Əvvəlki nümunəyə bu model üzrə baxaq.
 
 - _Məqsəd._ Məlumatı istifadəmiz üçün kifayət qədər sürətli şəkildə saxlamağın yolunu tapmalıyıq.
-- _Hazırkı vəziyyət._ Əlaqəli verilənlər bazalarını yaxşı bilirik. Amma bu problem üçün kifayət qədər sürətli olmayacaqlar. Son tarix qətidir və dəstəyə ehtiyacımız var.
+- _Hazırkı vəziyyət._ Relyasion verilənlər bazalarını yaxşı bilirik. Amma bu problem üçün kifayət qədər sürətli olmayacaqlar. Son tarix qətidir və dəstəyə ehtiyacımız var.
 - _Variantlar._ Kənar məsləhətçi cəlb edə bilərik, amma baha başa gəlir və dərhal vaxtı olmaya bilər. Fərqli verilənlər bazalarını özümüz sınaya bilərik, amma canlı mühitdə hansını seçmək barədə məlumatlı qərar vermək üçün təcrübəmiz azdır. Şirkətdə kimin oxşar problemi həll etdiyini öyrənib məsləhət ala bilərik.
 - _Yekun._ Alice-in komandasından məsləhət almağa qərar verdik, çünki əvvəllər oxşar həll qurmuş ola bilərlər. Onunla sonra görüşəcək, nəticəni birlikdə nəzərdən keçirəcək və necə davam edəcəyimizə qərar verəcəyik.
 

@@ -1,5 +1,9 @@
 ## 6. İlin ən gözəl vaxtı — İş nəticələrinin qiymətləndirilməsi
 
+> _Həyatı başa düşmək üçün geriyə baxmaq, onu yaşamaq üçün isə irəli getmək lazımdır._
+>
+> — Søren Kierkegaard
+
 Qarşıdakı həftələrin təqviminə baxanda bu tanış narahatlıq hissi haradan gəlir? Hə, doğrudur. Qiymətləndirmə vaxtıdır. Əvvəlki şirkətinizdə ilk iş qiymətləndirmənizi xatırlayırsınız. Rəhbərinizin otağının qarşısında dayanarkən keçirdiyiniz həyəcanı. Otaqdan çıxan həmkarlarınızın üzündəki qorxunu. Soyuq qapı dəstəyinə toxunan tərli ovucunuzu. Dəhşətli idi. Otağa girib stulda əyləşdiniz və rəhbərinizin danışmasını səssizcə gözlədiniz.
 
 «Deməli», o, sorğu dolu səslə dedi. «Sizcə, bu il necə işləmisiniz?»
@@ -41,7 +45,7 @@ Qiymətləndirmənin pis keçməsinin səbəblərindən biri hər iki tərəfin 
 
 Qiymətləndirmə _ikitərəfli_ proses olmalıdır. Həbsxana komissiyasının məhbusun azadlığa çıxıb-çıxmamasına dair hökm verməsinə çevrilməsin. Görüşə qədərki həftələrdə həm siz, həm də əməkdaşınız hazırlaşmağa vaxt və səy sərf edəcəksiniz. O, öz işi barədə düşünəcək, siz də onun nəticələrinə baxacaqsınız. Həmkarlarından rəy toplayıb onunla birlikdə müzakirə edəcəksiniz. Gələcək məqsədlərindən danışması üçün vaxt və imkan yaradacaqsınız.
 
-Menecer kimi rolunuz söhbəti _asanlaşdırmaqdır_. Əməkdaşınıza inkişafına kömək edən bir söhbət verin.
+Menecer kimi rolunuz söhbəti _asanlaşdırmaqdır_. Söhbəti elə aparın ki, əməkdaşınız növbəti inkişaf addımını müəyyənləşdirə bilsin.
 
 #### 2-ci yanlış fikir — Qiymətləndirmə şirkətin yerinə yetirdiyi bir prosedurdur
 
@@ -99,19 +103,15 @@ Hazırlığa görüşlərdən təxminən üç həftə əvvəl başlamağı tövs
 - Hər əməkdaş üçün həmkar rəyi istəyəcək, toplayacaq və təqdim edəcəksiniz. Həmkarlarınız nə qədər bacarıqlı olsalar da, rəylərin toplanması gözlədiyinizdən uzun çəkir. Hər əməkdaşın tanış olacağı müxtəlif fikirlər toplamaq üçün kifayət qədər vaxt ayırın.
 - Canlı mühitdə problemlər, xətalar, təcili işlər və məzuniyyətlər çıxacaq. Erkən başlamaq belə hallara vaxt saxlayır.
 
-![](images/p0117-02.png)
+![Boş qiymətləndirmə cədvəli. Hər sütun bir əməkdaşa, hər sətir isə hazırlıq mərhələsinə və ya həmkar rəyinə ayrılıb.](images/p0117-02.png)
 
-İndi izləmə cədvəlini quraq. Orijinalın 106-cı səhifəsindəki əlavə bölməyə baxın. İlk işi elə indi tamamlayın və cədvəldə işarələyin. Hər görüşü təqvimə salın. Hazırlıq öncədən görülübsə, qiymətləndirmə bir saata rahat sığa bilər. Bu halda mövcud təkbətək görüş vaxtlarından istifadə edin. Həmin həftə təqvimdə görüşün adını dəyişmək kifayətdir. Beləcə, boş vaxt tapmaq üçün təqvimdə yenidən yer açmalı olmayacaqsınız.
+İndi izləmə cədvəlini quraq. Aşağıdakı «Qiymətləndirmə cədvəlini qurun» məşqində hər sətrin izahı verilib. İlk işi elə indi tamamlayın və cədvəldə işarələyin. Hər görüşü təqvimə salın. Hazırlıq öncədən görülübsə, qiymətləndirmə bir saata rahat sığa bilər. Bu halda mövcud təkbətək görüş vaxtlarından istifadə edin. Həmin həftə təqvimdə görüşün adını dəyişmək kifayətdir. Beləcə, boş vaxt tapmaq üçün təqvimdə yenidən yer açmalı olmayacaqsınız.
 
 Cədvəli yaradın və görüşləri kənar şəxslərin eşitməyəcəyi otağa təyin edin.
 
-#### Həmkar rəyi toplamaq
-
-Pişik sürüsünü bir yerə yığmaqdan xoşunuz gəlirsə, həmkar rəyi toplamaq da xoşunuza gələcək. Şirkətinizdə bunun üçün daxili HR sistemi ola bilər. Adi e-poçt da bu işə yarayır.
-
 #### İndi siz sınayın — Qiymətləndirmə cədvəlini qurun
 
-Seçdiyiniz elektron cədvəl proqramında aşağıdakı sütunları yaradın.
+Seçdiyiniz elektron cədvəl proqramında hər əməkdaş üçün bir sütun ayırın. Nümunədəki sətirləri belə doldurun.
 
 - Əməkdaş. Qiymətləndirəcəyiniz hər əməkdaşın adı.
 - Forma paylaşılıb. Boş qiymətləndirmə formasını yaradıb əməkdaşla paylaşanda «bəli» yazın.
@@ -121,6 +121,10 @@ Seçdiyiniz elektron cədvəl proqramında aşağıdakı sütunları yaradın.
 - Görüş təyin edilib. Qiymətləndirməni təqvimə salanda «bəli» yazın.
 - Həmkar rəyləri toplanıb. Rəyləri əməkdaşın oxuması üçün vahid sənədə köçürüb «bəli» qeyd edin.
 - Məqsədlər. Görüşdən sonra əməkdaşın növbəti altı ayda üzərində işləyəcəyi məqsədləri dəqiqləşdirib birlikdə razılaşdırın. Bitirəndə «bəli» yazın.
+
+#### Həmkar rəyi toplamaq
+
+Pişik sürüsünü bir yerə yığmaqdan xoşunuz gəlirsə, həmkar rəyi toplamaq da xoşunuza gələcək. Şirkətinizdə bunun üçün daxili HR sistemi ola bilər. Adi e-poçt da bu işə yarayır.
 
 Cədvəldə hər əməkdaş üçün rəy verəcək üç-beş nəfər seçin. Mümkün qədər fərqli baxışları əhatə edin.
 
@@ -135,24 +139,24 @@ Yaxın komanda yoldaşlarından bir neçəsi ilə kifayətlənməyin. Əməkdaş
 
 Kimlərdən rəy istəyəcəyinizi seçib cədvələ yazın. Sonra aşağıdakı şablondan istifadə edib hər birinə məktub göndərə bilərsiniz.
 
-Salam,
-
-Məktubun mövzu sətrindəki həmkar haqqında rəyinizi öyrənmək istərdim. Sizi seçmişəm, çünki həmin şəxslə yaxından işləyirsiniz və ya o, sizin birbaşa rəhbərinizdir. İmkan olsa, rəyinizi qarşıdakı iki həftə ərzində göndərin.
-
-Həmkar rəyi qiymətləndirmə zamanı faydalı məlumat verir. Əməkdaşla birbaşa rəhbəri arasında danışılan mövzular, adətən, hər ikisinə tanış olur. Təşkilatdakı başqa insanlardan gələn fikirlər isə əməkdaşın rolunda necə nəticə göstərdiyinə daha dolğun baxmağa kömək edir.
-
-Xahiş edirəm, aşağıdakı sualları cavablandırın.
-
-- Bu əməkdaş son altı ayda hansı işlərdə xüsusilə yaxşı nəticə göstərib?
-- Sizcə, nəyi fərqli etməlidir və niyə?
-- Əlavə olaraq hansı rəyi vermək istərdiniz?
-- Rəyinizin anonim qalmasını istəyirsiniz?
-
-Bu məktuba birbaşa cavab verə bilərsiniz.
+> Salam,
+>
+> Məktubun mövzu sətrindəki həmkar haqqında rəyinizi öyrənmək istərdim. Sizi seçmişəm, çünki həmin şəxslə yaxından işləyirsiniz və ya o, sizin birbaşa rəhbərinizdir. İmkan olsa, rəyinizi qarşıdakı iki həftə ərzində göndərin.
+>
+> Həmkar rəyi qiymətləndirmə zamanı faydalı məlumat verir. Əməkdaşla birbaşa rəhbəri arasında danışılan mövzular, adətən, hər ikisinə tanış olur. Təşkilatdakı başqa insanlardan gələn fikirlər isə əməkdaşın rolunda necə nəticə göstərdiyinə daha dolğun baxmağa kömək edir.
+>
+> Xahiş edirəm, aşağıdakı sualları cavablandırın.
+>
+> - Bu əməkdaş son altı ayda hansı işlərdə xüsusilə yaxşı nəticə göstərib?
+> - Sizcə, nəyi fərqli etməlidir və niyə?
+> - Əlavə olaraq hansı rəyi vermək istərdiniz?
+> - Rəyinizin anonim qalmasını istəyirsiniz?
+>
+> Bu məktuba birbaşa cavab verə bilərsiniz.
 
 Rəy istəyi göndərilən xanaları qırmızıdan sarıya dəyişin.
 
-![](images/p0119-14.png)
+![Altı əməkdaşın hər biri üçün rəy verəcək beş həmkar seçilib. Dörd qiymətləndirmə görüşü təqvimə salınıb.](images/p0119-14.png)
 
 Sonra gözləyin. Bəzən xeyli gözləməli olacaqsınız. Rəy gəldikcə xananı yaşıl edin. Bəzi insanlar təcili olmayan məktublara gec cavab verirlər. Adətən bir həftə gözləyir, sonra cavab verməyənlərə nəzakətli xatırlatma göndərirəm. Hamıdan cavab gəlməyə bilər. Elə bu səbəbdən əvvəlcədən hər əməkdaş üçün beş nəfərə qədər həmkar seçdik. İnsanlar məzuniyyətdə ola və ya layihənin altında qala bilərlər. Onlardan bir kömək istədiyinizi unutmayın. Bir xatırlatma kifayətdir. Əməkdaş üçün kifayət qədər müxtəlif rəy yığılmayıbsa, başqa həmkarlara müraciət edin.
 
@@ -193,7 +197,7 @@ Sənədi əvvəlcədən oxuyan əməkdaş ilk dörd mərhələdən öz tempi il�
 
 Bu sualların hər birinə daha ətraflı baxaq.
 
-#### Nailiyyətlər
+##### Nailiyyətlər
 
 **Sual.** _Son altı ayda böyük və kiçik nailiyyətlərinizi düşünün. Hansı işlərinizlə qürur duyursunuz və niyə?_
 
@@ -201,7 +205,7 @@ Söhbət müsbət məqamdan başlayır. Çox insan öz nailiyyətlərindən dan�
 
 Məsələn, onun şəxsi nailiyyətlərə, yoxsa komandanın nailiyyətlərinə diqqət çəkdiyini görə bilərsiniz. _Onun_ əsas uğur hesab etdiyi işlər barədə fikrini _öz_ müşahidələrinizlə müqayisə edirsiniz. Görüşdə tərif vermək üçün də xeyli mövzu yaranır.
 
-#### Geriyə baxış
+##### Geriyə baxış
 
 **Sual.** _Hazırkı rolunuzda özünüzü necə hiss edirsiniz? Son qiymətləndirmədən bəri bu hiss yaxşıya, yoxsa pisə dəyişib?_
 
@@ -209,19 +213,19 @@ Nailiyyətlərdən sonra əməkdaş özü barədə düşünür. Karyerasında v�
 
 _İnsana uyğun iş_ fəslindəki kafedral ustalarını və bazar gəzənlərini xatırlayın. Əməkdaş olduğu yerdə özünü tam rahat hiss edə və bunun əksini təsəvvür etməkdə çətinlik çəkə bilər. Bu normaldır. Sual bəzən adamı özü barədə çoxsaylı yeni suallar verməyə də sövq edə bilər. Bu da normaldır. Hər iki cavab görüşdə danışmaq üçün material verir.
 
-#### İnkişaf
+##### İnkişaf
 
 **Sual.** _Bu dövrdə nə daha yaxşı gedə bilərdi? Sizcə, hansı bacarıqları inkişaf etdirməlisiniz?_
 
 Öz vəziyyəti barədə düşündükdən sonra əməkdaş inkişaf etdirmək istədiyi cəhətlərə baxır. Bunlar texniki bacarıqlardan insanlararası ünsiyyətə qədər dəyişə bilər. Özünü necə gördüyünü anlayır, bunu öz baxışınızla və həmkar rəyləri ilə müqayisə edə bilirsiniz.
 
-Gələcək
+##### Gələcək
 
 **Sual.** _Şirkətdə gələcəyinizi düşünün. Hara getmək istəyirsiniz? İdeal halda nəyə nail olmaq və ya nə üzərində işləmək istərdiniz? Yoxsa hazırkı işinizdən razısınız?_
 
 Bu sual hətta məqsədləri çox aydın insanlar üçün də çətindir. Kafedral ustaları olduğu yerdə tam məmnun ola bilərlər. Bazar gəzənləri tamam başqa bir işdə olmaq istəyə bilərlər. Bunu özünüzə qarşı qəbul etməyin. Onlar yenilik görmək və maraqlarını təmin etmək istəyirlər. Əməkdaş hazırkı işindən razıdırsa, bu, sevinməli haldır. Özünə uyğun yeri tapıb.
 
-#### Dəstək
+##### Dəstək
 
 **Sual.** _Gələcəkdə istədiyiniz yerə çatmaq üçün nə cür dəstəyə ehtiyacınız var?_
 
@@ -237,19 +241,19 @@ Qiymətləndirmənin ikinci hissəsini siz yazırsınız. Hər əməkdaş üçü
 
 Bu suallara da ətraflı baxaq.
 
-#### Nailiyyətlər
+##### Nailiyyətlər
 
 **Sual.** _Bu əməkdaş son altı ayda hansı işi ilə sizi heyran edib? Ən böyük nailiyyətləri hansılardır?_
 
 Əməkdaşın qazandığı uğurlar haqqında öz fikrinizi yazın. Ortaq sənəddə onun yazdıqlarını görə bilsəniz də, onları olduğu kimi təkrarlamağa tələsməyin. İşə öz baxışınızı verin. Onun görmədiyi hansı cəhətləri müşahidə etmisiniz? Ona təbii gəldiyindən fərqinə varmadığı güclü xüsusiyyətlər görmüsünüz? Onları qeyd edin. Bütöv komanda baxımından işinin necə göründüyünü də yazın.
 
-#### İnkişaf
+##### İnkişaf
 
 **Sual.** _Sizcə, bu əməkdaş hansı sahələrdə inkişaf etməyə diqqət yetirməlidir? Hansı xüsusiyyət və bacarıqları üzərində işləyə bilər və siz buna necə kömək edə bilərsiniz?_
 
 Bu bölmə inkişaf haqqındadır. İşdə çətinlik çəkən adam üçün də iradı inkişaf imkanı kimi ifadə edin. Yaxşılaşmaq üçün hansı mümkün addımlar olduğunu və menecer kimi necə kömək edə biləcəyinizi düşünün. Bəlkə bu hissə ən yaxşı işləyən əməkdaşlar üçün daha çətin olacaq. Onların daha da irəli getməsi üçün nə edə biləcəyinizi düşünmək səy tələb edir. Uğurlu əməkdaşlar yeni çətinliklərlə daha çox inkişaf etdikləri üçün bu xüsusilə vacibdir.
 
-#### Həmkar rəyi
+##### Həmkar rəyi
 
 **Sual.** _Həmkar rəylərində hansı əsas mövzular təkrarlanır? Artıq bildiklərinizi təsdiqləyir, yoxsa yeni müşahidələr var?_
 
@@ -267,7 +271,7 @@ Yazını görüşdən xeyli əvvəl bitirməyə çalışın. Hər iki tərəfin 
 
 Hər iki tərəf öz hissəsini tamamlayanda, görüşdən əvvəl izləmə cədvəliniz aşağıdakı şəklə bənzəməlidir.
 
-![](images/p0125-02.png)
+![Görüşlərdən əvvəl hər altı əməkdaşın forması doldurulub, rəylər toplanıb və görüşlər təyin edilib. Məqsədlər üçün ayrılan sətir hələ boşdur.](images/p0125-02.png)
 
 ### Görüş günü nə etməli
 
@@ -341,7 +345,3 @@ Bu fəsildə bunları öyrəndik.
 - _Maaş artımını_ necə çatdırmaq və niyə bunu qiymətləndirmədən ayrı vaxtda etmək.
 
 Növbəti fəsildə işə qəbuldan danışacağıq.
-
-_Fürsət qapınızı döymürsə, özünüz bir qapı düzəldin._
-
-➤ _Milton Berle_

@@ -1,5 +1,9 @@
 ## 8. Oyun bitdi
 
+> Sağ ol, Mario, amma şahzadəmiz başqa qaladadır!
+>
+> — Toad
+
 E-poçt yazırsınız. Gözünüzün ucu ilə soldan kiminsə yaxınlaşdığını görürsünüz. Cümlənin sonuna nöqtə qoyub məktubu göndərir, eyni vaxtda stulu çevirib gələn adama baxırsınız. Samdır.
 
 «Nə olub?»
@@ -111,7 +115,7 @@ Bunların qarşısını almaq üçün etibarlı və açıq münasibət qurun. Ki
 
 - _Karyera inkişafı._ Altı ay, iki il və daha uzun müddət ərzində hara çatmaq istəyirlər? _İlin ən gözəl vaxtı_ fəslində düşünmək və hədəf qoymaq üçün qiymətləndirmədən istifadə etdik. _Büllur kürə_ fəslində arzuları dərindən anlamağa kömək edən iki hissəli karyera məşqi ilə tanış olacaqsınız. İllər boyunca ona qayıtmaq olar.
 - _Maslounun ehtiyaclar iyerarxiyası._ _İnsana uyğun iş_ fəslindəki modeli əməkdaşla danışmısınız? Arabir yenidən baxın. İnsan potensialını gerçəkləşdirməyə doğru gedir, yoxsa aşağı pillələrdə ödənilməyən ehtiyaclar onu narahat edir? Bunları həll etmək üçün nə edə bilərsiniz?
-- _Xırda, təkrarlanan narahatlıqlar._ Eyni xırda problem hər dəfə təkrarlandıqda nəhayət adamı özündən çıxara bilər. Komandada kiminləsə ünsiyyət daim çətinlik yaradır? Kod bazasındakı texniki borc onları qəzəbləndirir? Köhnəlmiş build sistemi bezdirir? Bunları öyrənib əməkdaşa düzəliş etmək imkanı verin. Həmkarı ilə çətin söhbəti aparmağa kömək edin, texniki borcu azaltmağa, daha yaxşı build sistemi təklif edib tətbiq etməyə vaxt ayırın. Uzun müddət əl çatdıra bilmədiyin problemi aradan qaldırmaq böyük məmnunluq verir.
+- _Xırda, təkrarlanan narahatlıqlar._ Eyni xırda problem hər dəfə təkrarlandıqda nəhayət adamı özündən çıxara bilər. Komandada kiminləsə ünsiyyət daim çətinlik yaradır? Kod bazasındakı texniki borc onları qəzəbləndirir? Köhnəlmiş yığım sistemi bezdirir? Bunları öyrənib əməkdaşa düzəliş etmək imkanı verin. Həmkarı ilə çətin söhbəti aparmağa kömək edin, texniki borcu azaltmağa, daha yaxşı yığım sistemi təklif edib tətbiq etməyə vaxt ayırın. Uzun müddət əl çatdıra bilmədiyin problemi aradan qaldırmaq böyük məmnunluq verir.
 
 #### İndi siz sınayın — Qarşısı alına biləcək ayrılıqlar
 
@@ -191,16 +195,16 @@ Qeydləri HR və rəhbərinizlə paylaşın ki, gözləntilərin aydın, ədalə
 
 #### PIP sənədini hazırlamaq
 
-Məzmun razılaşdırıldıqdan sonra onu rəsmi şəkildə yazın. Sənədləşdirmə prosesin əsas hissəsidir. Nümunə üçün Stephen adlı xəyali əməkdaşa baxaq. O, səbəb bildirmədən işə gəlmir və senior vəzifəsində gözlənilən sürət və keyfiyyətlə iş görmür. Tutaq ki, komanda üzvlərinin rəylərini artıq rəsmi şəkildə toplamısınız.
+Məzmun razılaşdırıldıqdan sonra onu rəsmi şəkildə yazın. Sənədləşdirmə prosesin əsas hissəsidir. Nümunə üçün Stiven adlı xəyali əməkdaşa baxaq. O, səbəb bildirmədən işə gəlmir və tutduğu yüksək vəzifədə gözlənilən sürət və keyfiyyətlə iş görmür. Tutaq ki, komanda üzvlərinin rəylərini artıq rəsmi şəkildə toplamısınız.
 
 #### Nümunə — PIP-in giriş hissəsi
 
 Sizə iş nəticələrinin yaxşılaşdırılması planının (PIP) tətbiq edildiyini bildiririk. Bu sənəddə narahatlıq doğuran sahələri və sizdən gözləntilərimizi açıqlayır, həmin gözləntiləri qarşılayacaq səviyyəyə çatmağınız üçün imkan yaradırıq.
 
-Son altı ayda iş nəticələriniz komandada narahatlıq yaradıb. Senior səviyyənizə baxmayaraq, davranışınız bir neçə dəfə gözlənilən standartı qarşılamayıb və işinizin keyfiyyətinə də təsir göstərib. Bunu aşağıdakı faktlar göstərir.
+Son altı ayda iş nəticələriniz komandada narahatlıq yaradıb. Təcrübənizə baxmayaraq, davranışınız mütəmadi olaraq gözlənilən səviyyədən aşağı olub və işinizin keyfiyyətinə də təsir göstərib. Bunu aşağıdakı faktlar göstərir.
 
 - Yanvarda rəhbərinizə və komandaya məlumat vermədən, səbəb göstərmədən dörd gün işdə olmamısınız.
-- Uzaqdan qoşulmaq imkanı təklif edilsə də, ofisə gec gəlməyiniz üzündən ən azı üç həftəlik komanda görüşünü qaçırmısınız.
+- Uzaqdan qoşulmaq imkanı təklif edilsə də, ofisə gec gəlməyiniz üzündən komandanın həftəlik görüşlərinin ən azı üçündə iştirak etməmisiniz.
 - Evdən işləyərkən komandanın vacib mesajlarına 24 saatdan artıq cavab verməmisiniz.
 - Həmin dövrdə halların yarısından çoxunda sprint öhdəliklərinizi yerinə yetirə bilməmisiniz. Bunun səbəbi çox vaxt əvvəlcədən xəbər vermədən işdə olmamağınız olub.
 
@@ -212,7 +216,7 @@ Giriş hissəsində bunlar aydın görünür.
 - Səbəblər konkret, faktlara əsaslanan nümunələrlə göstərilir.
 - İstənilən nəticə və yaxşılaşmaq fürsəti aydın ifadə edilir.
 
-İndi orijinalın 162-ci səhifəsindəki nümunədə Stephenin çatmalı olduğu məqsədlərə baxaq. Onları faktla ölçmək mümkün olmalıdır və səmimi səy göstərən əməkdaş üçün əlçatan olmalıdırlar. Mümkün olduqda dəqiq vaxt, gün və hərəkət göstərin.
+İndi isə Stivenin planı uğurla başa vurması üçün qarşısına qoyulan məqsədlərə baxaq. Onları faktla ölçmək mümkün olmalıdır və səmimi səy göstərən əməkdaş üçün əlçatan olmalıdırlar. Mümkün olduqda dəqiq vaxt, gün və hərəkət göstərin.
 
 #### Nümunə — PIP-in məqsədləri
 
@@ -233,9 +237,9 @@ Məqsədlərə çata bilməsəniz və yaxşılaşma mümkün olmasa, sonrakı ad
 Sənədin sonunda görüşdən sonra doldurulacaq yerlər saxlayın.
 
 - Plan müddətində razılaşdırılan təlim və əlavə dəstək.
-- Lazım gəldikdə məqsədlərin dəqiqləşdirilməsi. Məsələn, «vaxtında» sözünü konkret təhvil tarixi və ya müəyyən sayda hekayə xalına uyğun işi neçə günə görmək gözləntisi ilə açıqlaya bilərsiniz.
+- Lazım gəldikdə məqsədlərin dəqiqləşdirilməsi. Məsələn, «vaxtında» sözünü konkret təhvil tarixi və ya müəyyən sayda iş balı (story point) ilə qiymətləndirilən tapşırığı neçə günə görmək gözləntisi ilə açıqlaya bilərsiniz.
 
-Sənədi hər ikiniz imzalamalısınız.
+Sənəddə hər ikinizin imzası üçün də yer ayırın.
 
 #### PIP-i təqdim etmək və həyata keçirmək
 
@@ -266,13 +270,9 @@ Bəzən ayrılıq qərarını nə siz, nə də əməkdaş verir. Bu, ştat ixtis
 
 Xəbəri verəndə sakit qalın, mətnə və qeydlərinizə əsaslanın. Qarşı tərəfin qəzəbinə qəzəblə cavab verməyin. Dinləyin, başa düşməyə çalışın və qərarı dəyişmək səlahiyyətinizin olmadığını izah edin. Bu, menecer kimi ən çətin işlərinizdən biridir. Öhdəsindən gələcəksiniz, amma ağır olacaq. Əməkdaş üçün isə daha ağırdır.
 
-![](images/p0174-08.png)
+#### İşdən çıxarılma xəbərini vermək
 
-**Əməkdaşla yolları ayırmaq.** Lazım olan inzibati, hüquqi və həmkar dəstəyini almaq üçün rəhbərinizə və HR komandasına müraciət edin.
-
-#### Ayrılıq görüşü
-
-![](images/p0175-02.png)
+Lazım olan inzibati, hüquqi və həmkar dəstəyini almaq üçün rəhbərinizə və HR komandasına müraciət edin.
 
 Həyəcanlansanız və rəhbəriniz bunu sizin yerinizə etməyi təklif etsə belə, xəbəri şəxsən siz verin. Əməkdaşlarınızın yanında yaxşı gündə olduğu kimi pis gündə də olmalısınız. Bu da həmin pis günlərdən biridir.
 
@@ -291,7 +291,3 @@ Həyəcanlansanız və rəhbəriniz bunu sizin yerinizə etməyi təklif etsə b
 - _Əməkdaşla yolları necə ayırmalı._ PIP-in nə vaxt istifadə edildiyini, necə yazıldığını və prosesdə nə etməli olduğunuzu öyrəndiniz. Çətin də olsa, problem həllə doğru gedir. Ya nəticə yaxşılaşır, ya da əməkdaş ayrılır və yerinə başqasını götürə bilirsiniz.
 
 Bu qədər vidalaşmadan sonra növbəti fəsildə daha müsbət bir mövzuya keçəcəyik. _Bütün departamentdə_ insanlara kömək etməyin yollarına baxacağıq. Bu, bacarıqlarınızı inkişaf etdirir, işinizin görünməsinə və təsirinizin artmasına kömək edir. Öz komandanızdan kənarda da insanlara fayda verə bilirsiniz.
-
-_Xeyirxahlığın artığı olmaz._
-
-➤ _Francis Bacon_

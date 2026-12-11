@@ -1,12 +1,16 @@
 ## 5. İnsana uyğun iş
 
-Keçən həftə irəliləyiş hiss etdiniz. Hər əməkdaşla ilk təkbətək görüşü keçirdiniz və söhbəti gözləntiləri razılaşdırmaq məşqi əsasında qurdunuz. Yaxşı alındı. Onlar sizin haqqınızda, siz də onların haqqında çox şey öyrəndiniz. Ən əsası, güclü komandanız olduğuna əminsiniz. Senior əməkdaşlarınız bacarıqlı və bilikli görünür. Daha az təcrübəli əməkdaşlarınız isə istedadlıdır və töhfə vermək, inkişaf etmək üçün fürsət axtarırlar.
+> _Axtardığınız droidlər bunlar deyil._
+>
+> — Obi-Wan Kenobi
+
+Keçən həftə irəliləyiş hiss etdiniz. Hər əməkdaşla ilk təkbətək görüşü keçirdiniz və söhbəti gözləntiləri razılaşdırmaq məşqi əsasında qurdunuz. Yaxşı alındı. Onlar sizin haqqınızda, siz də onların haqqında çox şey öyrəndiniz. Ən əsası, güclü komandanız olduğuna əminsiniz. Təcrübəli əməkdaşlarınız bacarıqlı və bilikli görünür. Daha az təcrübəli əməkdaşlarınız isə istedadlıdır və töhfə vermək, inkişaf etmək üçün fürsət axtarırlar.
 
 Təcrübə səviyyələri ilə yanaşı, xarakterlərindəki fərqlər də sizi təəccübləndirdi. Ben keçən həftə canlı mühitdəki problemin öhdəsindən məharətlə gəldi. Onunla sektorda keçirdiyi ən yaddaqalan dövrlərdən danışdınız. Görünür, həmin dövrlərin ortaq cəhəti xaos və qeyri-müəyyənlik idi. Qarışıq vəziyyətlər onun yaradıcılığını və problem həll etmək bacarığını gücləndirir.
 
-Amy isə tam əksinədir. Ben qədər təcrübəli olsa da və platformanın böyük hissəsini dəstəkləyən axtarış infrastrukturunu, demək olar, təkbaşına qursa da, dəyişikliyə dözə bilmir. Şirkətdə ən çox zövq aldığı vaxtlar həftələrlə çətin, az qala akademik xarakterli paylanmış sistem problemlərinə diqqətini cəmləyə bildiyi dövrlər olub. Dediyinə görə, ən çox o vaxt sevinib ki, axtarış infrastrukturunun yenilənməsi canlı mühitə çıxanda apardığı yük testləri və performans profilləşdirməsi nəticələri tam doğruldub. Bir işi əla görmək və şirkətdə həmin işin mütəxəssisi olmaq ona məmnunluq verir.
+Amy isə tam əksinədir. Ben qədər təcrübəli olsa da və platformanın böyük hissəsini dəstəkləyən axtarış infrastrukturunu, demək olar, təkbaşına qursa da, dəyişikliyə dözə bilmir. Şirkətdə ən çox zövq aldığı vaxtlar həftələrlə çətin, az qala akademik xarakterli paylanmış sistem problemlərinə diqqətini cəmləyə bildiyi dövrlər olub. Dediyinə görə, ən çox o vaxt sevinib ki, axtarış infrastrukturunun yenilənməsi canlı mühitə çıxanda sistemin davranışı onun yük sınaqları və məhsuldarlıq ölçmələri əsasında verdiyi proqnozu tam doğruldub. Bir işi əla görmək və şirkətdə həmin işin mütəxəssisi olmaq ona məmnunluq verir.
 
-Junior əməkdaşlar arasında da oxşar fərqlər gördünüz. Tara daha çox Benə bənzəyirdi. İstifadəçi interfeysinin arxitekturasından axtarış infrastrukturunun necə işlədiyinə qədər hər şeyi öyrənmək, hətta canlı mühitdə onu dəstəkləyən DevOps işlərinə qoşulmaq istəyirdi. Başa düşdünüz ki, sizin işinizin bir hissəsi onun yenilik istəyinə yer açmaq və eyni zamanda komandaya mənalı töhfə verməsini təmin etmək olacaq. Paulo isə daha çox Amy-yə bənzəyirdi. React üzrə dərin texniki mütəxəssis olmaq istəyirdi. Komanda onu bu məqsədə çox yaxınlaşdırmayan funksiyalar hazırlayanda əsəbiləşirdi.
+Karyerasının əvvəlində olan əməkdaşlar arasında da oxşar fərqlər gördünüz. Tara daha çox Benə bənzəyirdi. İstifadəçi interfeysinin arxitekturasından axtarış infrastrukturunun necə işlədiyinə qədər hər şeyi öyrənmək, hətta canlı mühitdə onu dəstəkləyən DevOps işlərinə qoşulmaq istəyirdi. Başa düşdünüz ki, sizin işinizin bir hissəsi onun yenilik istəyinə yer açmaq və eyni zamanda komandaya mənalı töhfə verməsini təmin etmək olacaq. Paulo isə daha çox Amy-yə bənzəyirdi. React üzrə dərin texniki mütəxəssis olmaq istəyirdi. Komanda onu bu məqsədə çox yaxınlaşdırmayan funksiyalar hazırlayanda əsəbiləşirdi.
 
 Əvvəlki şirkətinizdə işə qəbul edən menecerlər üçün keçdiyiniz təlim yadınıza düşür. Arakəsməli iş yerləri və idarəetmə üslubu kimi, təlim də xeyli köhnəlmişdi. HR portalında baxsanız da, videodakı xışıltı və üfüqi xətlər onun VHS kasetindən köçürüldüyü təəssüratını yaradırdı. Utandırıcı dərəcədə süni, ssenari üzrə gedən müsahibənin sonunda diktor dedi ki, öyrəndiyiniz üsullarla həmişə _işə uyğun adamı_ seçə biləcəksiniz.
 
@@ -38,7 +42,7 @@ Pul və əmlaka böyük dəyər verən iqtisadi sistemdə və mədəniyyətdə y
 
 İnsanın özünü xoşbəxt, həvəsli və məmnun hiss etməsinə bir çox amil təsir edir. Ən tanınmış psixoloji modellərdən birini Abraham Maslou 1943-cü ildə dərc edib. Ona adətən _Maslounun ehtiyaclar iyerarxiyası_ deyirlər. Modeli piramida şəklində quran Maslounun özü olmayıb. Deyilənə görə, bu təsvir sonralar idarəetmə kitablarından birində yaranıb. Bununla belə, piramida modeli başa düşməyi asanlaşdırır.
 
-![](images/p0094-03.png)
+![Maslounun ehtiyaclar iyerarxiyası aşağıdan yuxarıya doğru fizioloji ehtiyaclar, təhlükəsizlik, sevgi və mənsubiyyət, hörmət və özünügerçəkləşdirmə pillələrindən ibarətdir.](images/p0094-03.png)
 
 Maslounun iyerarxiyasında aşağıdan yuxarıya beş ehtiyac səviyyəsi var. Ən geniş və təməl ehtiyaclar piramidanın aşağısında, daha yüksək səviyyəli ehtiyaclar isə yuxarısındadır. Hər pillə özündən əvvəlkinin üzərində qurulur. Bir səviyyənin ehtiyacları ödənəndə növbəti səviyyə əlçatan olur.
 
@@ -114,11 +118,11 @@ Bunu anlamaq üçün öyrənmə nəzəriyyəsinə baxaq. Xüsusilə Lev Vıqotsk
 
 Vıqotski müəyyən mövzularda təbii marağa əsaslanan inkişafın yaxşı işlədiyini gördü. Məsələn, uşaqlar danışmağı çox az birbaşa təlimlə öyrənirlər. Əksər digər mövzularda isə öyrənməni daha yaxşı irəli aparmaq üçün _daha bilikli bir insanın_ iştirakı lazım idi. Bu, xüsusilə riyaziyyat və yazıya aid idi.
 
-Yaxın inkişaf zonası insanın təkbaşına irəliləyə bilmədiyi, amma daha bacarıqlı birinin köməyi ilə işi görə bildiyi sahədir. İnsan tapşırığı anlayıb başa vurduqdan sonra daha çətin işləri götürə bilir. Bununla yaxın inkişaf zonasının sərhədi də daha mürəkkəb tapşırıqlara doğru genişlənir. Ən yaxşı müəllimlər və məktəblər uşaqların bu zonada öyrənməsinə şərait yaradır. Orijinalın 87-ci səhifəsindəki diaqram anlayışı göstərir.
+Yaxın inkişaf zonası insanın təkbaşına irəliləyə bilmədiyi, amma daha bacarıqlı birinin köməyi ilə işi görə bildiyi sahədir. İnsan tapşırığı anlayıb başa vurduqdan sonra daha çətin işləri götürə bilir. Bununla yaxın inkişaf zonasının sərhədi də daha mürəkkəb tapşırıqlara doğru genişlənir. Ən yaxşı müəllimlər və məktəblər uşaqların bu zonada öyrənməsinə şərait yaradır. Aşağıdakı diaqram tapşırığın çətinliyi artdıqca bu zonanın harada yerləşdiyini göstərir.
+
+![Çətinlik artdıqca tapşırıqlar üç qrupa bölünür. İnsan birinci qrupdakı işləri müstəqil, ikinci qrupdakıları köməklə görə bilir. Üçüncü qrupdakı işləri isə köməklə belə görə bilmir. Ortadakı qrup yaxın inkişaf zonasıdır.](images/p0099-01.png)
 
 Bu nəzəriyyə geriyə baxanda adi məntiq kimi görünür. Bununla belə, insanın bacarıqlarının davamlı inkişaf etməsi üçün iki vacib şərti göstərir.
-
-![](images/p0099-01.png)
 
 - Öyrənənlərə yaxın inkişaf zonasına düşən tapşırıqlar _verilməlidir_.
 - Tapşırığı dəstəklə başa çatdırmağa kömək edəcək _daha bilikli insanlar_ olmalıdır.
@@ -135,7 +139,7 @@ Hər tapşırığa sadəcə görüləsi bir iş kimi və ya bir əməkdaşın ya
 
 Həvalə etmə və yaxın inkişaf zonası barədə öyrəndiklərinizi birləşdirərək əməkdaşlığı, öyrətməyi və öyrənməyi təşviq edin, komandanın bacarıqlarını inkişaf etdirin. Güclü komandalarda əməkdaşlar öz yaxın inkişaf zonalarını tanıyır və həmin zonada işləmək istəyirlər. Həmin insanlar özlərindən az bilən həmkarlarına fəal şəkildə öyrədirlər. Beləcə, vaxtilə aldıqları dəstəyi başqalarına göstərirlər.
 
-Bunu tapşırıq səviyyəsində müxtəlif üsullarla tətbiq edə bilərsiniz. Məsələn, çətin proqramlaşdırma tapşırığını az təcrübəli komanda üzvünə həvalə edin və onu daha təcrübəli biri ilə cütləşdirin. Bu, junior əməkdaşın proqramlaşdırma, senior əməkdaşın isə mentorluq bacarığını inkişaf etdirir. Gələcəkdə menecer olmaq istəyən komanda üzvünə öz qərarlarınızdan birini verməyi və ya işlərinizdən birini görməyi də həvalə edə bilərsiniz. Prosesdə ona mentorluq edin ki, bacarıqlarını inkişaf etdirsin və qərar vermək səlahiyyəti qazansın.
+Bunu tapşırıq səviyyəsində müxtəlif üsullarla tətbiq edə bilərsiniz. Məsələn, çətin proqramlaşdırma tapşırığını az təcrübəli komanda üzvünə həvalə edin və onu daha təcrübəli biri ilə cütləşdirin. Bu, az təcrübəli əməkdaşın proqramlaşdırma, təcrübəli əməkdaşın isə mentorluq bacarığını inkişaf etdirir. Gələcəkdə menecer olmaq istəyən komanda üzvünə öz qərarlarınızdan birini verməyi və ya işlərinizdən birini görməyi də həvalə edə bilərsiniz. Prosesdə ona mentorluq edin ki, bacarıqlarını inkişaf etdirsin və qərar vermək səlahiyyəti qazansın.
 
 #### İndi siz sınayın — Yaxın inkişaf zonası
 
@@ -153,7 +157,7 @@ Heç Diablo, World of Warcraft və ya yaşımın üstünü açan EverQuest kimi 
 
 Aşağıdakı şəkildə videooyun personajının qılıncla döyüşmə bacarıqları üçün xəyali bir ağac göstərilir. Personaj əvvəlcə əsas qılınc zərbəsini öyrənir, sonra bacarıq xallarını hara yatıracağını seçir. Oyunçu müxtəlif istiqamətləri sınaqdan keçirə bilər. Ağacın üstünlüyü odur ki, lap əvvəldən son məqsədi görmək olur. Müdafiədən sonra cavab zərbəsində (_riposte_) ustalaşmaq lazımdırsa, oyunçu bilir ki, əvvəlcə əsas zərbəni, sonra rəqibin zərbəsini dəf etməyi (_parry_), sonda isə cavab zərbəsini öyrənməlidir.
 
-![](images/p0101-03.png)
+![Qılınc ustalığının bacarıq ağacı. Əsas zərbənin ikinci səviyyəsindən sonra rəqibin zərbəsini dəf etməyi, bunun ikinci səviyyəsindən sonra isə cavab zərbəsini öyrənmək mümkündür.](images/p0101-03.png)
 
 Bu bacarıq ağacına yaxın inkişaf zonası baxımından da baxa bilərik. Yeni başlayan personaj dərhal cavab zərbəsinin ustası ola bilmir. Əvvəlcə əsasları mənimsəyir, sonra irəliləyir. Bəs həmin düşüncəni əməkdaşların inkişafına tətbiq etsək?
 
@@ -170,7 +174,7 @@ Sonra əməkdaşla beynəlxalq konfransda çıxış etməyə gedən yolda konkre
 
 Bacarıqlarını tədricən inkişaf etdirə biləcəyi mövzuları və çıxış imkanlarını birlikdə müzakirə edin. Kimlərdən öyrənə və kimləri nümunə götürə biləcəyini düşünün. Yaxın inkişaf zonasında irəliləməsi üçün bu işləri hansı ardıcıllıqla görməli olduğunu müəyyənləşdirin. Addımları çəkib ilk mərhələyə çatmaq üçün bacarıq ağacı qurun.
 
-![](images/p0103-02.png)
+![Yerli görüşdə çıxışa hazırlıq üçün bacarıq ağacı. Natiqlərdən öyrənmək və kiçik qruplarda məşq etmək eyni vaxtda başlaya bilər. Sonra əməkdaş layihəsini əvvəlcə bir həmkarına, ardınca departamentə, sonda isə yerli görüşdə təqdim edir.](images/p0103-02.png)
 
 Ağac əməkdaşı hazırkı səviyyəsindən yerli görüşdə çıxış edə biləcəyi nöqtəyə gətirir. Bu, beynəlxalq konfransda çıxış etməyə hazır olmaq yolunda bir addımdır. Əməkdaş üçün belə işlərdən ibarətdir.
 
@@ -269,7 +273,3 @@ Bu fəsildə aşağıdakılara baxdıq.
 - Sonda əməkdaşlarınızın iki fərqli, eyni dərəcədə vacib meylini, _kafedral ustalarını_ və _bazar gəzənlərini_ öyrəndik. Hər iki tərəfə yaxın insanların işdən nə istədiklərini və onların ehtiyaclarını necə qarşılaya biləcəyinizi gördük.
 
 İndi təkbətək görüşlər üçün xeyli mövzunuz var. Onları müzakirəyə çıxarın. Növbəti fəsildə adətən ildə iki dəfə keçirilən xüsusi təkbətək görüşə, _iş nəticələrinin qiymətləndirilməsinə_ dərindən baxacağıq. Bir az istiqamətləndirmə ilə həmin görüşləri də həvəslə gözləməyi öyrənəcəksiniz.
-
-_Həyatı başa düşmək üçün geriyə baxmaq, onu yaşamaq üçün isə irəli getmək lazımdır._
-
-➤ _Søren Kierkegaard_

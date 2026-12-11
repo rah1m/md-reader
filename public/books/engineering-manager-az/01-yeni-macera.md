@@ -8,11 +8,11 @@ _Başqalarını idarə etməyə keçməzdən əvvəl özünüzü necə idarə ed
 
 _Elə isə başlayaq!_
 
+## 1. Yeni macəra
+
 _Əgər bir şey sizi qorxudursa, bəlkə də onu sınamağa dəyər._
 
 ➤ _Seth Godin_
-
-## 1. Yeni macəra
 
 İşçi kartını qarşınızda tutub yazılanlara baxırsınız. Yaxşı ki, adınızı düzgün yazıblar. Şəkil isə bir az heyif olub. Kartı yenidən cibinizə qoyursunuz. Artıq iş yerindəsiniz. Bu, ilk gününüzdür.
 
@@ -32,7 +32,7 @@ Lisa ofisin döşəmədən tavana qədər pəncərələri olan tərəfinə doğr
 
 «Oldu, sağ olun!» deyirsiniz. Lisa tələsik lövhələrdən birinin arxasına keçir. Bu lövhədə mürəkkəb riyazi işarələr əvəzinə son dərəcə pis çəkilmiş bir at şəkli və altında yazı var. Gözlərinizi qıyıb oxuyursunuz.
 
-«Salam, yeni _kişnə_ qonşu!» 
+«İ-i-iha, xoş gəldin, yeni qonşu!»
 
 Ay aman. Əyləşirsiniz və stul bərkdən cırıldayır. Qolunuzu tərpədirsiniz. Yenə eyni səs. Deyəsən, adam tez bezəcək.
 
@@ -46,7 +46,7 @@ _Lisa_
 
 Növbəti məktub avtomatik göndərilmiş mesaja oxşayır.
 
-#### Xoş gəlmisiniz!
+_Xoş gəlmisiniz!_
 
 _Şirkətimizin bir üzvü olmağınızdan qürur duyuruq. Şəxsi məlumatlarınızın düzgünlüyünü yoxlamaq üçün aşağıdakı keçidə klikləyin._
 
@@ -100,13 +100,11 @@ Yeni təşkilata menecer kimi qoşulmaq, hətta elə işlədiyiniz şirkətdə b
 - İşim necə qiymətləndirilir?
 - Bu stulun cırıltısını necə kəsim axı?
 
-#### Özünü saxtakar kimi hiss etmək sindromu
-
-![](images/p0021-13.png)
-
-Yüksək nailiyyətləri olan insanlar bəzən öz bacarıqlarına elə şübhə ilə yanaşırlar ki, özlərini saxtakar və ya uğursuz biri kimi hiss edirlər. Buna impostor sindromu deyilir. Onlara elə gəlir ki, sadəcə bacarıqlı adam rolunu oynayırlar və tezliklə hamı bunu anlayacaq.
-
-Yeni menecer kimi belə hiss edirsinizsə, narahat olmayın. Bu, normaldır. Ehtiyatlı davranırsınız, çünki başqalarının xeyrinə yaxşı iş görmək istəyirsiniz. Yadınızda saxlayın ki, bu işi görməyə kifayət qədər hazırlıqlı olduğunuz üçün vəzifəni sizə veriblər. Zamanla özünüzü daha inamlı hiss edəcəksiniz. _İnsanlarla işləmək çətindir_ fəslində impostor sindromuna və onun təsirlərinə baxacağıq.
+> **Özünü saxtakar kimi hiss etmək sindromu**
+>
+> Yüksək nailiyyətləri olan insanlar bəzən öz bacarıqlarına elə şübhə ilə yanaşırlar ki, özlərini saxtakar və ya uğursuz biri kimi hiss edirlər. Buna impostor sindromu deyilir. Onlara elə gəlir ki, sadəcə bacarıqlı adam rolunu oynayırlar və tezliklə hamı bunu anlayacaq.
+>
+> Yeni menecer kimi belə hiss edirsinizsə, narahat olmayın. Bu, normaldır. Ehtiyatlı davranırsınız, çünki başqalarının xeyrinə yaxşı iş görmək istəyirsiniz. Yadınızda saxlayın ki, bu işi görməyə kifayət qədər hazırlıqlı olduğunuz üçün vəzifəni sizə veriblər. Zamanla özünüzü daha inamlı hiss edəcəksiniz. _İnsanlarla işləmək çətindir_ fəslində impostor sindromuna və onun təsirlərinə baxacağıq.
 
 Hazırlıq səviyyənizdən asılı olaraq vaxtınızı nəyə sərf edəcəyinizi bəlkə də artıq planlaşdırmısınız. Amma bir çox yeni menecer hər addımda işinin nədən ibarət olduğunu yerindəcə uydurduğunu, hətta bu işi görməyə səriştəsinin çatmadığını düşünür. Karyeranız boyu müxtəlif üslubda çalışan rəhbərləriniz olmuş ola bilər. Bəlkə sakit, müdrik bir meneceriniz olub və fikirlərini üzbəüz söhbətlərdən daha yaxşı yazılı şəkildə, sistemli ifadə edib. Bəlkə enerjili, təşəbbüskar bir meneceriniz olub və komandanı həvəsləndirmək üçün əlindən gələni etsə də, dəstəyi pərakəndə olub. Bəlkə də ehtiyacınız olan vaxt heç vaxt ortalıqda görünməyən bir meneceriniz olub. İnanın, belə əhvalatlar eşitmişəm. Bəs siz necə davranmalısınız?
 
@@ -122,11 +120,11 @@ Zamanla komandanız barədə müstəqil fikir formalaşdıra biləcəksiniz. Onl
 
 Həmin üç baxış bucağına nəzər salaq.
 
-![](images/p0022-08.png)
+![Üç baxış bucağı — sizin, rəhbərinizin və komandanızın müşahidələri](images/p0022-08.png)
 
 - _Öz müşahidələriniz._ Komanda ilə gündəlik işləyərkən gördüklərinizdir. İşə yenicə başladığınız üçün öz fikrinizi formalaşdırana qədər başqalarının müşahidələrinə də söykənəcəksiniz.
 - _Rəhbərinizin müşahidələri._ Rəhbəriniz sizin işinizin nəticələri ilə maraqlanacaq. Bu nəticələr mahiyyətcə komandanızın nəticələridir. Rəhbəriniz komanda barədə nə düşünür və niyə?
-- _Komandanızın müşahidələri._ Buraya əslində komandanın hər bir üzvünün fərdi fikri daxildir. Sadəlik üçün bunlara birlikdə baxacağıq. Onlar özləri və həmkarları barədə nə düşünürlər? Daha böyük bir şirkətin tərkibində özlərini necə hiss edirlər?
+- _Komandanızın müşahidələri._ Buraya əslində komandanın hər bir üzvünün fərdi fikri daxildir. Sadəlik üçün bunlara birlikdə baxacağıq. Onlar özləri və həmkarları barədə nə düşünürlər? Şirkətin bir hissəsi kimi özlərini necə hiss edirlər?
 
 İlk vəzifəniz bu baxışları öyrənməkdir. Sonra onları müqayisə edib işə haradan başlayacağınızı müəyyənləşdirə bilərsiniz.
 
@@ -153,32 +151,25 @@ Məsələn, aşağıdakıları öyrənə bilərsiniz.
 
 Bəlkə, cırıldayan stulunuzu düzəltməyin sirrini də öyrənəcəksiniz.
 
-#### İlk söhbətə başlamaq
-
-![](images/p0024-10.png)
-
-Menecerliyə keçəndə üzləşdiyim ən çətin işlərdən biri söhbət aparmaq bacarığımı inkişaf etdirmək idi. Böyüyəndə yaxşı bildiyim mövzular üzrə dərindən söhbət etmək mənə asan gəlirdi. Adi, gündəlik söhbətləri davam etdirmək isə çətin idi. Buna görə yeni insanlarla danışmaq və ilk dəfə tanış olmaq mənim üçün asan keçmirdi.
-
-Əməkdaşınızla ilk görüşdə söhbətə başlamağı asanlaşdıran bir üsul var. Açıq suallar verin ki, söhbətin böyük hissəsini onlar aparsınlar. Axtardığınız məlumatın söhbətdə təbii şəkildə üzə çıxmasına imkan verin. Bunu belə təsəvvür edin. Komiksdəki fikir buludu bütün söhbət boyu qarşı tərəfin başı üzərində qalsın. Bu kouçinq üsulunu _Dost qazanmaq və insanlara təsir etmək_ fəslində daha ətraflı öyrənəcəyik.
-
-Bu sualları sınaya bilərsiniz.
-
-- Həftəniz necə keçir?
-- Hazırda nə üzərində işləyirsiniz?
-- Komandanın son vaxtlar istifadəyə verdiyi hansı işlə xüsusilə qürur duymusunuz?
-- Sizcə, komanda əsasən nəyə cavabdehdir?
-- Komanda yoldaşlarınızın işləri necə gedir?
-
-#### İlk söhbətə başlamaq
-
-![](images/p0025-02.png)
-
-- Burada işləməklə bağlı ən çox nəyi bəyənirsiniz?
-- Bəs ən az nəyi bəyənirsiniz?
-- Hamının danışmaqdan çəkindiyi hansı məsələ var?
-- Sizcə, hansı bir məsələdə sizə kömək edə bilərəm?
-
-Sualların istənilən birindən və ya hamısından istifadə edə bilərsiniz. Söhbət dayananda və ya qarşınızdakı adam da mənim əvvəllər olduğum kimi çox danışan biri olmayanda işə yarayırlar.
+> **İlk söhbətə başlamaq**
+>
+> Menecerliyə keçəndə üzləşdiyim ən çətin işlərdən biri söhbət aparmaq bacarığımı inkişaf etdirmək idi. Uşaq vaxtı yaxşı bildiyim mövzular üzrə dərindən söhbət etmək mənə asan gəlirdi. Adi, gündəlik söhbətləri davam etdirmək isə çətin idi. Buna görə yeni insanlarla danışmaq və ilk dəfə tanış olmaq mənim üçün asan keçmirdi.
+>
+> Əməkdaşınızla ilk görüşdə söhbətə başlamağı asanlaşdıran bir üsul var. Açıq suallar verin ki, söhbətin böyük hissəsini onlar aparsınlar. Axtardığınız məlumatın söhbətdə təbii şəkildə üzə çıxmasına imkan verin. Bunu belə təsəvvür edin. Komiksdəki fikir buludu bütün söhbət boyu qarşı tərəfin başı üzərində qalsın. Bu kouçinq üsulunu _Dost qazanmaq və insanlara təsir etmək_ fəslində daha ətraflı öyrənəcəyik.
+>
+> Bu sualları sınaya bilərsiniz.
+>
+> - Həftəniz necə keçir?
+> - Hazırda nə üzərində işləyirsiniz?
+> - Komandanın son vaxtlar istifadəyə verdiyi hansı işlə xüsusilə qürur duymusunuz?
+> - Sizcə, komanda əsasən nəyə cavabdehdir?
+> - Komanda yoldaşlarınızın işləri necə gedir?
+> - Burada işləməklə bağlı ən çox nəyi bəyənirsiniz?
+> - Bəs ən az nəyi bəyənirsiniz?
+> - Hamının danışmaqdan çəkindiyi hansı məsələ var?
+> - Sizcə, hansı bir məsələdə sizə kömək edə bilərəm?
+>
+> Sualların istənilən birindən və ya hamısından istifadə edə bilərsiniz. Söhbət dayananda və ya qarşınızdakı adam da mənim əvvəllər olduğum kimi çox danışan biri olmayanda işə yarayırlar.
 
 Əməkdaşlarınızla vaxt keçirdikcə onların hazırkı vəziyyətində çoxlu problem və fikir ayrılıqları üzə çıxacaq. Bunlar ünsiyyətdən və stressdən tutmuş insanlararası münasibətlərə qədər müxtəlif məsələlər ola bilər. Həmin məsələlər komanda üzvlərinin işdəki təcrübəsini yaxşılaşdırmağa başlamaq üçün imkan yaradır. Əsas mövzuları qeyd dəftərində, noutbukda və ya istədiyiniz başqa bir vasitədə yazın. _Əvvəlcə özünüzü idarə edin_ fəslində məlumatları qeyd etmək və idarə etmək üçün bir sistemə daha ətraflı baxacağıq.
 
@@ -191,8 +182,6 @@ Dərhal tədbir görməyə tələsməyin. Qeydlərinizi saxlayın və həftənin
 #### Komandanızın hər üzvü ilə həftəlik təkbətək görüş planlaşdırın
 
 Artıq hamı ilə tanış olmusunuz. İndi görüşləri təqvimə salmağın vaxtıdır. Menecerliyə qədər gördüyünüz işdən asılı olaraq, bəlkə görüşlərdən bacardığınız qədər qaçırdınız. Çətin proqramlaşdırma məsələsini həll etməyə kökləndiyiniz anda görüş iş axınınızı pozurdu. Tezliklə görəcəksiniz ki, menecer işinin xeyli hissəsi görüşlərdə görülür. Görüşlərə ciddi allergiyanız varsa, bunu demək xoş olmasa da, indidən qaçın. Bu görüşlərdə çox vaxt keçirəcəksiniz. Davam etsəniz, onlara alışa, hətta onları sevə bilərsiniz. Mənə inanın.
-
-![](images/p0026-02.png)
 
 > **Yaradıcı iş görənlərin və menecerlərin iş qrafiki**
 >
@@ -212,15 +201,13 @@ Bu qaydaları nəzərə alın.
 
 Bir məqam da var. Yəqin, təqviminiz hələ çox dolu deyil. Axı ilk həftənizdir. Bundan istifadə edib hər əməkdaşdan sizinlə görüşmək üçün günün hansı saatının ona daha uyğun olduğunu soruşun. Bu, nəzakətli yanaşmadır və onların iş axınını pozmamaq üçün ən yaxşı fürsəti yaradır.
 
-#### Axın vəziyyəti
-
-![](images/p0027-02.png)
-
-Mihály Csíkszentmihályi-nin 1975-ci ildə irəli sürdüyü _axın_ anlayışı insanın gördüyü işə həvəslə və tamamilə qapıldığı zehni vəziyyəti ifadə edir.
-
-Bu yüksək məhsuldarlıq vəziyyətini proqramlaşdıranda, rəsm çəkəndə, yazı yazanda, toxuyanda, velosipedinizi təmir edəndə və ya bacarıqla diqqət tələb edən başqa işlərdə yaşamış ola bilərsiniz.
-
-Proqramçılar ən məhsuldar işləmək üçün çox vaxt axın vəziyyətinə güvənirlər. Belə olanda diqqətlərini bütünlüklə gördükləri işə yönəldə bilirlər. Mürəkkəb bir xətanın səbəbini araşdıranda bu xüsusilə vacibdir.
+> **Axın vəziyyəti**
+>
+> Mihály Csíkszentmihályi-nin 1975-ci ildə irəli sürdüyü _axın_ anlayışı insanın gördüyü işə həvəslə və tamamilə qapıldığı zehni vəziyyəti ifadə edir.
+>
+> Bu yüksək məhsuldarlıq vəziyyətini proqramlaşdıranda, rəsm çəkəndə, yazı yazanda, toxuyanda, velosipedinizi təmir edəndə və ya bacarıqla diqqət tələb edən başqa işlərdə yaşamış ola bilərsiniz.
+>
+> Proqramçılar ən məhsuldar işləmək üçün çox vaxt axın vəziyyətinə güvənirlər. Belə olanda diqqətlərini bütünlüklə gördükləri işə yönəldə bilirlər. Mürəkkəb bir xətanın səbəbini araşdıranda bu xüsusilə vacibdir.
 
 Hamı ilə təkbətək görüşləri təqvimə saldınız? Əla. Hələ bir tanışlıq görüşü də keçirməlisiniz.
 
@@ -248,11 +235,11 @@ Araşdırma başa çatdı. İndi öyrəndiklərinizin nə demək olduğuna baxaq
 
 Komandadan və rəhbərinizdən öyrəndiklərinizi öz müşahidələrinizlə birləşdirin. Onları Venn diaqramındakı dairələr kimi üst-üstə qoyun. Sonra hər müşahidənin dairələrin hansı kəsişməsinə düşdüyünə baxın.
 
-![](images/p0028-06.png)
+![Üç baxışın kəsişdiyi sahələr — ortaq qənaətlər, rəhbərliyə və komandaya çatmayan məlumatlar, yanlış qənaətlər](images/p0028-06.png)
 
 Dairələrin kəsişdiyi dörd sahəyə və müşahidənin bu sahələrdən birinə düşməsinin nə demək olduğuna baxaq.
 
-- _Fikirlərin üst-üstə düşməsi._ Sizin, komandanızın və rəhbərinizin bölüşdüyü müşahidə və ya qənaətlər. Məsələn, hamınız komanda üzvlərinin ümumən razı olduğunu və ya test üçün istifadə olunan dev serverlərinin tez-tez sıradan çıxdığını görə bilərsiniz.
+- _Fikirlərin üst-üstə düşməsi._ Sizin, komandanızın və rəhbərinizin bölüşdüyü müşahidə və ya qənaətlər. Məsələn, hamınız komanda üzvlərinin ümumən razı olduğunu və ya proqramlaşdırma mühitindəki serverlərin tez-tez sıradan çıxdığını görə bilərsiniz.
 - _Rəhbərlikdən komandaya zəif ünsiyyət._ Siz və rəhbəriniz eyni fikirdəsiniz, komanda isə ya məsələdən xəbərsizdir, ya da sizinlə razılaşmır. Məsələn, hər ikiniz komandanın digər komandalara nisbətən canlı mühitdə daha çox xətaya səbəb olduğunu görürsünüz. Komanda isə bunun problem olduğunu bilmir. Nədənsə bu məsələ komandaya aydın çatdırılmayıb.
 - _Komandadan rəhbərliyə zəif ünsiyyət._ Siz və komandanız eyni müşahidəni bölüşürsünüz, rəhbəriniz isə bundan xəbərsizdir. Məsələn, həm siz, həm də komanda razılaşdırılmış yol xəritəsini yerinə yetirmək üçün kifayət qədər əməkdaş olmadığını görürsünüz. Rəhbəriniz isə komandanın çətinlik çəkdiyini bilmir. Nədənsə bu məsələ rəhbərliyə çatdırılmayıb.
 - _Yanlış qənaətlər._ Komanda və rəhbəriniz eyni fikirdədirlər, sizin müşahidəniz isə onlardan fərqlənir. Təşkilata yeni gəlmisinizsə və işin başqa yerdə fərqli görüldüyünü müşahidə etmisinizsə, bu halla daha çox qarşılaşa bilərsiniz. Məsələn, komanda və rəhbəriniz canlı mühitə buraxılış prosesinin qaydasında olduğunu düşünürlər. Siz isə ayda cəmi bir buraxılış edildiyini, prosesin çox əl əməyi tələb etdiyini və tez-tez uğursuz olduğunu görürsünüz. Əvvəlki iş yerinizdə komandalar istədikləri vaxt, çox vaxt hər gün, avtomatik olaraq canlı mühitə buraxılış edirdilər.
@@ -284,7 +271,3 @@ Uf! Bütün bunlardan sonra özünüzü necə hiss edirsiniz? Xeyli iş gördün
 - _Növbəti addımların siyahısını hazırladınız._ Bundan sonra diqqət ayıracağınız maraqlı məsələlər tapdınız.
 
 İlk həftəsində planı olmayan bir çox menecer özünü itirir. Siz isə bu həftənin öhdəsindən əla gəldiniz. Afərin! Bir anlıq menecerlikdən əvvəlki iş həyatınızı düşünün. İndi eyni anda həddən artıq çox iş getdiyini hiss edirsiniz? Topladığınız məlumatları qaydaya salmaq indidən çətinləşir? Oxumağa davam edin. Növbəti fəsil elə sizin üçündür.
-
-_Həyat doğrudan da evinizi qaydaya salandan sonra başlayır._
-
-➤ _Marie Kondo_

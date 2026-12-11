@@ -1,5 +1,9 @@
 ## 4. Təkbətək görüşlər
 
+> _Mənə kifayət qədər uzun bir ling və onu söykəmək üçün dayaq nöqtəsi verin, dünyanı yerindən tərpədim._
+>
+> — Arximed
+
 Bu gün günortadan sonra komandanızla təkbətək görüşlərə başlayırsınız. Təqvimdə üç görüş var — Ben, Katie və Lee ilə. Keçən həftə ilk görüşləriniz çox yaxşı keçdi, amma onda əsasən onların komandadakı rolları və üzərində işlədikləri layihələr barədə məlumat toplayırdınız. Bu gün artıq mətləbə keçəcəksiniz və özünüzü səhnəyə çıxacaqmış kimi həyəcanlı hiss edirsiniz.
 
 Bəs nədən danışacaqsınız? Dünən axşam sizə ilhamverici, həvəsləndirici, hətta həyata məna qatan bir yığın fikir gəlmişdi. Bu səhər isə həmin fikirlər yöndəmsiz, bayağı və ağılsız görünür. Həyəcanla barmaqlarınızı dizinizə döyəcləyirsiniz. Münasibətlərə yaxşı başlamaq istəyirsiniz. Qorxursunuz ki, bir neçə saatınız arada bir qırılan əzablı sükut içində keçəcək. Deməyə maraqlı sözünüz olmasa necə? Axı nə deməyiniz _gözlənilir_? Keçmiş rəhbərinizlə, demək olar, təmasınız yox idi. Ona görə masanın o biri tərəfində oturduğunuz vaxtdan nümunə götürə biləcəyiniz bir təcrübəniz də yoxdur. Yavaş-yavaş narahat olmağa başlayırsınız.
@@ -60,7 +64,7 @@ Kitabda indiyədək öyrəndiklərinizi tətbiq etmisinizsə, birbaşa sizə hes
 
 İmkan daxilində görüşü hər həftə eyni vaxtda və eyni yerdə keçirin. Tərəflərdən biri və ya hər ikisi uzaqdan işləyirsə, videokonfransdan istifadə edin. Yalnız zəruri hallarda vaxtı dəyişin. Əməkdaşlar güvənə biləcəkləri, müntəzəm və təhlükəsiz bir söhbət vaxtına sahib olsunlar. Zamanla həm siz, həm də onlar həftə ərzində ortaya çıxan mövzuları görüş üçün yığacaqsınız.
 
-Görüşü iclas otağı kimi, kənar adamların eşitmədiyi bir yerdə keçirin. Ofisin istirahət zonası və ya əməkdaşın masasının yanı kimi ümumi məkanlardan çəkinin. Başqaları şəxsi söhbətinizi eşidə bilər. Məkan seçimi həm də sizə şəxsi məsələlərdən danışmağın arzuolunmaz olduğu təəssüratını yarada bilər. Görüşün ən dəyərli və maraqlı hissəsi açıq və dürüst söhbətdir. Bunun üçün şərait yaradın. Qəhvəxanaya getməyi sevsəm də, ayrıca otaq daha sakitdir, həssas məlumatı başqa əməkdaşın təsadüfən eşitmə ehtimalı azdır və hər ikiniz diqqətinizi bir-birinizə verə bilirsiniz. Təkbətək görüş fərdi inkişaf üçündür. Süd köpürdən aparatın səsini batırmaq üçün qışqırmalı olmadığınız sakit yer tapmağa dəyər.
+Görüşü iclas otağı kimi, kənar adamların eşitmədiyi bir yerdə keçirin. Ofisin istirahət zonası və ya əməkdaşın masasının yanı kimi ümumi məkanlardan çəkinin. Başqaları şəxsi söhbətinizi eşidə bilər. Belə yer seçsəniz, əməkdaşınız elə düşünə bilər ki, onun şəxsi qayğılarını eşitmək istəmirsiniz. Görüşün ən dəyərli və maraqlı hissəsi açıq və dürüst söhbətdir. Bunun üçün şərait yaradın. Qəhvəxanaya getməyi sevsəm də, ayrıca otaq daha sakitdir, həssas məlumatı başqa əməkdaşın təsadüfən eşitmə ehtimalı azdır və hər ikiniz diqqətinizi bir-birinizə verə bilirsiniz. Təkbətək görüş fərdi inkişaf üçündür. Süd köpürdən aparatın səsini batırmaq üçün qışqırmalı olmadığınız sakit yer tapmağa dəyər.
 
 İkinci hazırlıq addımı hər görüşdə yenilənən gündəlik qurmaqdır. Mənim üçün ən asan yol Google Docs kimi paylaşıla bilən sənəddən istifadə etmək olub. Birbaşa mənə hesabat verən hər əməkdaşla yalnız ikimizə açıq, görüş gündəliyimizin olduğu sənəd saxlayıram. Orada müzakirə etdiklərimizi və hər iki tərəfin üzərinə götürdüyü işləri qeyd edə bilirik. Həftə ərzində vəziyyətlər və fikirlər yarandıqca onları sənədə yazmağa alışmışam. Əməkdaşlarımın çoxu da belə edir. Beləcə, görüş günü danışmağa kifayət qədər mövzu olur.
 
@@ -103,7 +107,7 @@ Aşağıdakılar öz görüşlərimdə istifadə etdiyim suallardır. Onları b�
 
 #### 1. Ən çox hansı sahələrdə dəstək istəyirsiniz?
 
-Bu sual bilərəkdən genişdir. Hər birinizin çox fərqli sahədə köməyə ehtiyacı ola bilər. Məsələn, komandanın texnologiya stekində üzləşdiyi çətinlikləri daha yaxşı başa düşmək üçün senior mühəndisinizin köməyinə ehtiyacınız ola bilər. O isə öz arxitektura ideyalarını komandada və komandadan kənarda irəli sürmək üçün daha çox dəstək istəyə bilər. Texniki məsələlərlə yanaşı, çətin həmkarlarla işləmək, müzakirədə və fikir ayrılığı zamanı daha inamlı danışmaq kimi məsələlər də ola bilər.
+Bu sual bilərəkdən genişdir. Hər birinizin çox fərqli sahədə köməyə ehtiyacı ola bilər. Məsələn, komandanın texnologiya stekində üzləşdiyi çətinlikləri daha yaxşı başa düşmək üçün təcrübəli mühəndisinizin köməyinə ehtiyacınız ola bilər. O isə öz arxitektura ideyalarını komandada və komandadan kənarda irəli sürmək üçün daha çox dəstək istəyə bilər. Texniki məsələlərlə yanaşı, çətin həmkarlarla işləmək, müzakirədə və fikir ayrılığı zamanı daha inamlı danışmaq kimi məsələlər də ola bilər.
 
 Cavab tapmaqda çətinlik çəkirlərsə, mövzuları özünüz təklif etməyə tələsməyin. Rəhbər kimi sizin təklifinizin arxasında xüsusi bir məqsəd olduğunu düşünüb razılaşa bilərlər. Halbuki fikirlərini toplamaq üçün sadəcə daha çox vaxta ehtiyacları ola bilər. Deyin ki, hazırda aydın cavab olmaması normaldır və ehtiyac yarananda sizə müraciət edə bilərlər. Həll yollarını da elə həmin an tapmaq lazım deyil. Bu mövzuları sonrakı görüşlərdə daha geniş müzakirə edib görüşlər arasında davamlılıq yarada bilərsiniz. Məsələn, əməkdaş texniki qərarlarına dair razılıq əldə etməkdə çətinlik çəkirsə, gələcəkdə konkret hadisələr əsasında bu məsələyə dəfələrlə qayıda bilərsiniz.
 
@@ -119,7 +123,7 @@ Dəstək və geribildirimin ən böyük təsiri hansı üsulla yaradacağını �
 
 #### 3. Birlikdə işləməyimizdə hansı çətinlik yarana bilər?
 
-İlk sualda olduğu kimi, düşünmək üçün onlara vaxt verin. Sizinlə bağlı ilk təəssüratları ünsiyyətlərinə təsir edə bilər. Məsələn, böyük qrup qarşısında danışmağa özlərinə güvənmirlər və belə hallarda fikrinizə etiraz etməkdən çəkinirlər. Yaxud siz JavaScript, onlar Java təcrübəsi ilə gəlirlər və texniki inkişaflarına çox kömək edə bilməyəcəyinizi düşünürlər. Bu narahatlıqların hamısını ciddi qəbul edin. İndi onları ətraflı müzakirə edib nə edə biləcəyinizi düşünmək imkanınız var. Son nümunədə texniki mentorluğu eyni bacarıqlara sahib senior mühəndisə həvalə etmək olar.
+İlk sualda olduğu kimi, düşünmək üçün onlara vaxt verin. Sizinlə bağlı ilk təəssüratları ünsiyyətlərinə təsir edə bilər. Məsələn, böyük qrup qarşısında danışmağa özlərinə güvənmirlər və belə hallarda fikrinizə etiraz etməkdən çəkinirlər. Yaxud siz JavaScript, onlar Java təcrübəsi ilə gəlirlər və texniki inkişaflarına çox kömək edə bilməyəcəyinizi düşünürlər. Bu narahatlıqların hamısını ciddi qəbul edin. İndi onları ətraflı müzakirə edib nə edə biləcəyinizi düşünmək imkanınız var. Son nümunədə texniki mentorluğu həmin sahədə təcrübəli mühəndisə həvalə etmək olar.
 
 Menecer vəzifəsinə yüksəlməyiniz şirkətdəki mövcud münasibətləri dəyişə bilər. Həmkarınızın rəhbəri olduqdan sonra yaxşı dost olaraq necə qalacaqsınız? Komandanızdan başqa biri də bu vəzifəyə müraciət edib və seçilməyibmi? Bu barədə hər ikiniz nə hiss edirsiniz? Danışın və vəziyyətin öhdəsindən birlikdə gəlməyin yollarını düşünün.
 
@@ -211,7 +215,7 @@ Cavabların heç birini bilməsəniz belə, suallar müzakirəyə təkan verir. 
 
 Əməkdaşınız çox sakitdirsə və ya mövzuları bir az dəyişmək istəyirsinizsə, bu nümunələrdən istifadə edə bilərsiniz.
 
-- _Arxitekturaya dərindən baxış._ Arabir əməkdaşdan işlədiyimiz sistemin bir hissəsinin son arxitekturasını göstərməsini istəyirəm. Sürət, dayanıqlılıq, ehtiyatlılıq və başqa cəhətlər haqqında suallar verirəm. Bəzən zəif nöqtələri görürük. Əsasən isə işi və infrastrukturun aid olduğu hissəni daha yaxşı anlayıram.
+- _Arxitekturaya dərindən baxış._ Arabir əməkdaşdan işlədiyimiz sistemin bir hissəsinin son arxitekturasını göstərməsini istəyirəm. Sürət, dayanıqlılıq, ehtiyat sistemlər və başqa cəhətlər haqqında suallar verirəm. Bəzən zəif nöqtələri görürük. Əsasən isə işi və infrastrukturun aid olduğu hissəni daha yaxşı anlayıram.
 - _Prosesə dərindən baxış._ Kodu canlı mühitə buraxmaq kimi bir işi görmək neçə addım tələb edir? Niyə? Addımların sayını azaltmaq mümkündürsə, bunu necə edərdiniz? Hansısa prosesi bütövlükdə çıxarmaq olarmı?
 - _Gördüyünüz uyğun bir məqalə._ Adətən Hacker News kimi texnologiya saytlarını oxuyuram. Maraqlı bir mövzu və ya açıq mənbəli layihə görmüşəmsə, onu söhbətə gətirirəm. Həmin sahədə gördüyümüz bir iş varsa, üstündə dayanıb təhlil edə bilərik. Belə söhbətlər adətən yenə üzərində işlədiyiniz məsələyə qayıdır.
 - _Öyrətmək._ Bu kitabı bitirəndə əməkdaşlarla danışmaq üçün çox mövzunuz olacaq. Paylaşsanız, işi sizin gözünüzlə daha yaxşı görə biləcəklər. Məsələn, daha az təcrübəli həmkarlarla işi bölüşərkən onların yeni bacarıqlar öyrənməsinə imkan verəcək şəkildə işi həvalə etməyi düşünüblərmi?
@@ -227,7 +231,32 @@ Görüş ərzində paylaşılan sənədə qeydlər yazın və görüləcək işi
 
 Məlumatı maddələrlə yazıram, görüləcək işləri isə həmişə qalın şriftlə göstərirəm. Mary adlı əməkdaşla keçirilmiş xəyali bir görüşün qeydləri aşağıdakı şəkildədir.
 
-![](images/p0088-02.png)
+![Mary ilə 1 aprel görüşünün qeydləri](images/p0088-02.png)
+
+> **1 aprel**
+>
+> **Mesajlaşma layihəsi**
+>
+> - İşlər qaydasındadır, sprint üçün götürdüyümüz öhdəlikləri yerinə yetirəcəyik.
+> - Tətbiqi GCP mühitinə yerləşdirəndə texniki çətinlik yarandı.
+> - Şəbəkə problemini Steve həll etdi.
+> - Bu aydan sonrakı işlərin siyahısı qarışıq görünür.
+> - **Mary istifadəçi araşdırmasının necə getdiyini Owen ilə danışacaq.**
+>
+> **Bob**
+>
+> - Bu həftə onunla işləmək çətin idi.
+> - Koduna irad bildiriləndə dərhal müdafiəyə keçir.
+> - **Bobla təkbətək görüşümdə bu məsələni qaldıracağam.**
+>
+> **İşə qəbul**
+>
+> - İki namizədlə ilk müsahibəni keçirdik. Hər ikisinin təcrübəsi bu vəzifə üçün az idi.
+>
+> **Bu il üçün təlim**
+>
+> - Mary KubeCon konfransına getmək istəyir.
+> - **Büdcənin təsdiqini alacağam.**
 
 Yaxşı qeydlər aparsanız, zamanla görüş sənədləriniz keçmişə baxmaq üçün faydalı mənbəyə çevrilir. Aylar, hətta illər əvvəl nələrdən danışdığınızı xatırlamaq üçün onlara göz gəzdirə bilərsiniz.
 
@@ -261,7 +290,3 @@ Bu həssas mövzudur. Hissləriniz sizə nəsə desə də, diaqnoz qoymaq tibb m
 - Sonradan görüləcək işləri unutmamaq üçün _qeyd aparmaq və növbəti addımları bölüşdürmək_.
 
 Əməkdaşlarla təkbətək daha çox vaxt keçirdikcə onların xarakterini, onları nəyin motivasiya etdiyini və arzularını daha yaxşı anlayacaqsınız. Növbəti fəsildə bu bilikdən necə istifadə edəcəyinizə baxacağıq. Məqsəd əməkdaşların onlara uyğun dərəcədə çətin, məmnunluq verən və karyera inkişafına uyğun iş görməsini təmin etməkdir.
-
-_Axtardığınız droidlər bunlar deyil._
-
-➤ _Obi-Wan Kenobi_

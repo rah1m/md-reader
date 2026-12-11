@@ -1,6 +1,10 @@
 ## 7. Bizə qoşulun!
 
-Rəhbəriniz Lisa ilə təkbətək görüşdəsiniz. Məlumatları sistemə qəbul edən konveyerin son yenilənməsini necə istifadəyə verəcəyinizi izah edib sözünüzü bitirəndə onun gülümsəməyə başladığını görürsünüz.
+> Fürsət qapınızı döymürsə, özünüz bir qapı düzəldin.
+>
+> — Milton Berle
+
+Rəhbəriniz Lisa ilə təkbətək görüşdəsiniz. Məlumatların qəbulu sisteminin son yeniləməsini necə istifadəyə verəcəyinizi izah edib sözünüzü bitirəndə onun gülümsəməyə başladığını görürsünüz.
 
 «Sizinlə danışmaq istədiyim başqa bir məsələ də var».
 
@@ -16,7 +20,7 @@ Dəftərinizə yazmağa başlayırsınız. İki ştat. Mümkün qədər tez.
 
 «Hansı təcrübə səviyyəsini hədəfləyirik? Büdcəmiz nə qədərdir?» deyə soruşursunuz.
 
-«Nəyə ehtiyacınız olduğunu siz müəyyənləşdirin. Şura hazırda büdcə məsələsində nikbindir. İki yaxşı senior tapa bilsəniz, onlar üçün vəsait ayıra bilərik».
+«Nəyə ehtiyacınız olduğunu siz müəyyənləşdirin. Şura hazırda büdcə məsələsində nikbindir. İki yaxşı böyük mühəndis tapa bilsəniz, onlar üçün vəsait ayıra bilərik».
 
 «Əla!» Dəftərinizə bir neçə qeyd də yazırsınız. «Bəs burada işə qəbul necə aparılır? Mən nə etməliyəm?»
 
@@ -70,11 +74,11 @@ Daha çox mühəndis götürməyə tələsməzdən əvvəl bütün komandanı v�
 
 #### Hər dəfə daha təcrübəli adam axtarmağa ehtiyac yoxdur
 
-Komandaya hansı bacarıqların lazım olduğunu müəyyənləşdirdikdən sonra uyğun təcrübə səviyyəsini də düşünün. «Tapa bildiyimiz ən təcrübəli mühəndisləri niyə götürməyək?» Yaxşı sualdır. Əlbəttə, güclü senior mühəndisləri işə götürməyə çalışın. Amma bu seçim həm çətin ola bilər, həm də konkret vəziyyətdə komanda üçün ən yaxşı nəticəni verməyə bilər.
+Komandaya hansı bacarıqların lazım olduğunu müəyyənləşdirdikdən sonra uyğun təcrübə səviyyəsini də düşünün. «Tapa bildiyimiz ən təcrübəli mühəndisləri niyə götürməyək?» Yaxşı sualdır. Əlbəttə, bacarıqlı böyük mühəndisləri işə götürməyə çalışın. Amma bu seçim həm çətin ola bilər, həm də konkret vəziyyətdə komanda üçün ən yaxşı nəticəni verməyə bilər.
 
 Layihə idarəetməsində _dəmir üçbucaq_ və ya _üçlü məhdudiyyət_ anlayışı sizə tanışdırmı? İdeal layihənin üç xüsusiyyəti var. O, _keyfiyyətli_, _sürətli_ və _ucuzdur_.
 
-![](images/p0133-05.png)
+![Layihənin üç məhdudiyyəti. Keyfiyyətli və sürətli iş baha, keyfiyyətli və ucuz iş ləng, sürətli və ucuz iş isə keyfiyyətsiz olur.](images/p0133-05.png)
 
 Praktikada isə adətən bunlardan ikisini eyni vaxtda əldə edə bilirsiniz.
 
@@ -84,9 +88,9 @@ Praktikada isə adətən bunlardan ikisini eyni vaxtda əldə edə bilirsiniz.
 
 İşə qəbulda da oxşar üçbucaq var.
 
-- Senior əməkdaşı tez tapmaq büdcəni aşa bilər. Çox vaxt başqa şirkətdə işləyən mütəxəssislə xüsusi əlaqə qurmaq, keçid üçün cəlbedici məbləğ və işə qəbul vasitəçisinə yüksək xidmət haqqı təklif etmək lazım gəlir.
+- Yüksək ixtisaslı əməkdaşı tez tapmaq büdcəni aşa bilər. Çox vaxt başqa şirkətdə işləyən mütəxəssislə xüsusi əlaqə qurmaq, keçid üçün cəlbedici məbləğ və işə qəbul vasitəçisinə yüksək xidmət haqqı təklif etmək lazım gəlir.
 - Büdcəyə uyğun və tez tapılan adam arzuladığınız bütün təcrübələrə sahib olmaya bilər. Seçiminiz elan çıxan vaxt fəal şəkildə iş axtaranlarla məhdudlaşır.
-- Büdcəyə tam uyğun ideal senior namizəd istədiyiniz vaxtda, yəni elə indi, tapılmaya bilər.
+- Büdcəyə tam uyğun təcrübəsi istədiyiniz səviyyədə olan ideal namizəd istədiyiniz vaxtda, yəni elə indi, tapılmaya bilər.
 
 Ştat sizə komandanın nəticəsini qorumaq və ya artırmaq üçün ayrılıbsa, onu doldurmaq üçün sonsuza qədər gözləyə bilməzsiniz. Mövcud büdcə və münasib müddət daxilində ən yaxşı seçimi edin. Elanı yazarkən və müsahibədə hazırkı bacarıqlar qədər _namizədin inkişaf potensialına_ da baxacaqsınız. Qarşıda görəcəyimiz kimi, elanda dəqiq texniki tələblərin uzun siyahısını yazmaq əvəzinə, yeni təcrübə və inkişaf imkanı təqdim edəcəyik.
 
@@ -94,7 +98,7 @@ Hər dəfə eynilə təsəvvür etdiyiniz adamı tapmayacağınıza görə ruhda
 
 Qalib komandada bir-iki ulduz ola bilər və başqaları onların bacarığından yaxşı yararlanmaq üçün oyunlarını uyğunlaşdırırlar. Hər oyunçunun diqqət mərkəzində olmağa öyrəşdiyi ulduzlar komandasında isə rollar necə bölünəcək? Bəzən bölünmür. Fərdi bacarığı daha aşağı, əməkdaşlığı daha güclü komanda onları uda bilir.
 
-Biz proqram hazırlayırıq, amma paralel aydındır. Senior mühəndis istiqamət göstərməyə, digərlərinin də ona uyğunlaşmasına öyrəşmiş ola bilər. Çoxlu qəti fikir sürəti ikiqat artırmaq əvəzinə münaqişə və pərakəndəlik yarada bilər. Təcrübəli və az təcrübəli əməkdaşların balansı seniorlara mentorluq imkanı yaradır və bütün komandanı inkişaf etdirir.
+Biz proqram hazırlayırıq, amma paralel aydındır. Böyük mühəndis istiqamət göstərməyə, digərlərinin də ona uyğunlaşmasına öyrəşmiş ola bilər. Çoxlu qəti fikir sürəti ikiqat artırmaq əvəzinə münaqişə və pərakəndəlik yarada bilər. Təcrübəli və az təcrübəli əməkdaşların balansı daha təcrübəli mühəndislərə mentorluq imkanı yaradır və bütün komandanı inkişaf etdirir.
 
 Hər dəfə mükəmməl uyğunluğu tapmamağınız bəlkə də ciddi problem deyil. Öyrənmək, inkişaf etmək və çətinlikləri birlikdə aşmaq istəyən insanları tapın. Uzunmüddətli perspektivdə komandanı yaxşılaşdıran onlardır. Üç LeBron James tapana qədər çox gözləyəcəksiniz. Tapsanız da, səbətə kimin atacağı üstündə mübahisə edə bilərlər.
 
@@ -131,14 +135,10 @@ Elan etmək istədiyiniz rolu müəyyənləşdirdikdən sonra vəzifə təsvirin
 
 #### Dostları işə götürmək haqqında
 
-![](images/p0136-15.png)
-
 Dostunuzu işə götürmək olarmı? İşində yaxşı olduğuna və şirkətdə uğurla işləyəcəyinə inandığınız üçün istəyirsinizsə, əlbəttə. Amma bəzi məqamları nəzərə alın.
 
 - Namizədləri qiymətləndirəndə hər birimizin şüurlu və qeyri-şüuri qərəzləri var. Dostunuz barədə əvvəlcədən müsbət düşünəcəksiniz. O da müsahibədən keçsin və siz mümkün qədər qiymətləndirmədən kənarda qalın. Gələndə qarşılaya, görüş bitəndə onunla danışa bilərsiniz.
 - Öz komandanıza dost tövsiyə edirsinizsə, eyni zamanda onun rəhbəri olacağınızı əvvəlcədən açıq danışın. İşdə ondan müəyyən nəticə gözləyəcəksiniz. Bu münasibətin dostluğunuza təsir edə biləcəyini görürsünüzsə, başqa rəhbərin komandasında vakansiya tövsiyə etmək daha yaxşı seçim ola bilər. Dostla digər əməkdaşlardan fərqli davranmaq ayrı-seçkilik yaradır.
-
-![](images/p0137-01.png)
 
 ### Yaxşı vakansiya elanı yazmaq
 
@@ -189,7 +189,7 @@ Oxucunun marağını oyatdıqdan sonra rolu təqdim edin. Fürsəti üç cəhət
 
 #### Nümunə — Vəzifənin təsviri
 
-Android tətbiqimiz üçün senior mühəndis axtarırıq. Dünyada on minlərlə insan ağıllı ev cihazlarını bu tətbiqdən idarə edir. Musiqi seçimindən yuxarı mərtəbədə yatan körpəyə baxmağa qədər yazdığınız kod insanların həyatında konkret fərq yaradacaq.
+Android tətbiqimiz üçün böyük mühəndis axtarırıq. Dünyada on minlərlə insan ağıllı ev cihazlarını bu tətbiqdən idarə edir. Musiqi seçimindən yuxarı mərtəbədə yatan körpəyə baxmağa qədər yazdığınız kod insanların həyatında konkret fərq yaradacaq.
 
 Nyu-York ofisimizdə müxtəlif ixtisaslardan ibarət komanda ilə işləyəcəksiniz. Çevik iş qaydamız günlərin bir hissəsini evdən işləməyə imkan verir. Android tətbiqi təcrübəsi üstünlükdür. Java-nı yaxşı bilir və öyrənməyi sevirsinizsə, işi mənimsəyə bilərsiniz. Heç kim yeni vəzifənin hər tərəfini ilk gündən bilmir. Biz əlindən gələnin ən yaxşısını etmək istəyən insanları axtarırıq.
 
@@ -211,7 +211,7 @@ Bu bölməni elə yazın ki, namizəd görəcəyi işi və onun əhəmiyyətini 
 
 Texnologiyanın imkanları ilə maraqlanan, öyrənməyə həvəsli, diqqətli və mehriban insanlar axtarırıq. Komandalarımızın yaxşı işləməsinin səbəblərindən biri onlara etibar etməyimizdir. Sizə güvənəcəyik və uğuru birlikdə qazanacağıq.
 
-Senior mühəndis kimi texniki mentorluqla komandanın bacarıqlarını artırmağınızı gözləyirik. İşimizi necə yaxşılaşdıra biləcəyimizi göstərməyinizi istərdik. Məzun proqramımız sizə sektora yeni gələnlərə də mentorluq etmək imkanı verəcək.
+Böyük mühəndis kimi texniki mentorluqla komandanın bacarıqlarını artırmağınızı gözləyirik. İşimizi necə yaxşılaşdıra biləcəyimizi göstərməyinizi istərdik. Məzun proqramımız sizə sektora yeni gələnlərə də mentorluq etmək imkanı verəcək.
 
 Yəqin ki, sahədə ən azı beş il işləmisiniz. Bununla belə, bizim üçün iş stajından daha maraqlısı həmin dövrdə nə etdiyinizdir. Hansı layihədə işləmisiniz, necə qurulub və onu uğurlu edən nə olub?
 
@@ -225,7 +225,7 @@ Vacib hissəyə çatdıq! İmkan olduqda maaş aralığını elanda göstərin k
 
 #### Nümunə — Maaş və əlavə imkanlar
 
-Senior mühəndislərimizə təcrübə və təsir dairəsindən asılı olaraq 150 000–250 000 dollar ödəyirik. Tibbi və stomatoloji sığorta, işçinin pensiya yığımına şirkət tərəfindən əhəmiyyətli əlavə ödəniş, yayda cümə günləri günortadan sonra istirahət və başqa imkanlar təklif edirik. Ofisimizin çaya gözəl mənzərəsi var. Naharımızı birlikdə yeyib qayıqların keçməsinə baxmağı sevirik.
+Böyük mühəndislərimizə təcrübə və təsir dairəsindən asılı olaraq 150 000–250 000 dollar ödəyirik. Tibbi və stomatoloji sığorta, işçinin pensiya yığımına şirkət tərəfindən əhəmiyyətli əlavə ödəniş, yayda cümə günləri günortadan sonra istirahət və başqa imkanlar təklif edirik. Ofisimizin çaya gözəl mənzərəsi var. Naharımızı birlikdə yeyib qayıqların keçməsinə baxmağı sevirik.
 
 Bu hissəni ikinci dərəcəli üstünlüklərlə doldurmayın. Bir vaxtlar elanlarda faktiki əməkhaqqı haqqında az, stolüstü tennis, stolüstü futbol, pulsuz içkilər və qəlyanaltılar barədə çox yazılırdı. Bunlar xoşdur, amma maddi təminat və mənalı işlə müqayisədə daha az əhəmiyyətlidir.
 
@@ -241,16 +241,10 @@ CV-nizi və qısa müraciətinizi careers@dyncompsys.com ünvanına göndərin. 
 
 Namizədi daha çox öyrənməyə həvəsləndirən, oxunaqlı və dəvətkar elan yazmağa çalışın. Elanın dili fərqinə varmadan bəzi insanları müraciətdən çəkindirə bilər. Bu təsir xüsusən qadın namizədlərdə müşahidə olunub.
 
-- _Tələbləri uzun siyahıya çevirməyin._ Müəllifin istinad etdiyi Hewlett-Packard araşdırmasına görə [San13], kişilər orta hesabla tələblərin 60 faizini qarşılayanda müraciət edir, qadınlar isə çox vaxt hamısını qarşılamağı gözləyirlər.
-- _Gender qərəzi yaradan sözlərdən çəkinin._ Araşdırma [GFK11] bəzi söz və ifadələrin müəyyən genderlə əlaqələndirildiyini göstərir. Mətninizi həmin araşdırmaya əsaslanan onlayn alətlə yoxlaya bilərsiniz.
+- _Tələbləri uzun siyahıya çevirməyin._ 2014-cü ildə Hewlett-Packard şirkətində aparılmış araşdırmaya görə [San13], kişilər orta hesabla tələblərin 60 faizini qarşılayanda müraciət edir, qadınlar isə çox vaxt hamısını qarşılamağı gözləyirlər.
+- _Gender qərəzi yaradan sözlərdən çəkinin._ Araşdırma [GFK11] bəzi söz və ifadələrin müəyyən genderlə əlaqələndirildiyini göstərir. Mətninizi həmin araşdırmaya əsaslanan [Gender Decoder aləti](http://gender-decoder.katmatfield.com) ilə yoxlaya bilərsiniz.
 - _İşin nəticəsini təsvir edin._ Namizədlər arasında uşağa və ya ailə üzvünə qayğı göstərənlər var. Çevik iş və yarımştat imkanlarını açıqlayın. Görməli olduqları işi və əldə edəcəkləri nəticəni aydınlaşdırın.
 - _Müxtəlifliyi dəstəkləyin._ Şirkət müxtəlifliyə önəm verirsə, bunu bildirin. _Müasir iş yeri_ fəslində bunun üzərində dayanacağıq. Fərqli təcrübələri birləşdirən komanda daha yaxşı işləyir.
-
-### Müsahibə prosesini qurmaq
-
-Şirkətdə hazır müsahibə prosesi ola və ya onu qurmaq sizə həvalə edilə bilər. Şirkətin ölçüsü və sizə verilən sərbəstlik dəyişiklik imkanlarınıza təsir edir. Mövcud qaydalar daxilində də həm özünüz, həm namizəd üçün rahat və faydalı müsahibə keçirə bilərsiniz.
-
-> 1. http://gender-decoder.katmatfield.com
 
 #### İndi siz sınayın — Vəzifə təsviri yazın
 
@@ -259,9 +253,13 @@ Namizədi daha çox öyrənməyə həvəsləndirən, oxunaqlı və dəvətkar el
 - Şirkətin saytındakı elanları oxuyun. Nə düşünürsünüz? Nəyi dəyişərdiniz?
 - Şirkətin özünü təqdim etməsindən razısınız? Təkmilləşdirmək üçün şirkətdə kimlə danışa bilərsiniz?
 
-![](images/p0143-08.png)
+### Müsahibə prosesini qurmaq
+
+Şirkətdə hazır müsahibə prosesi ola və ya onu qurmaq sizə həvalə edilə bilər. Şirkətin ölçüsü və sizə verilən sərbəstlik dəyişiklik imkanlarınıza təsir edir. Mövcud qaydalar daxilində də həm özünüz, həm namizəd üçün rahat və faydalı müsahibə keçirə bilərsiniz.
 
 Müsahibə prosesi qıfa bənzəyir. Bir tərəfdə müraciətlər gəlir, o biri tərəfdə təklifinizi qəbul edən namizəd var. Namizəd irəlilədikcə onun işə götürülməsi ehtimalı artır və hər iki tərəf prosesə daha çox vaxt sərf edir. Ona görə seçimi mərhələ-mərhələ daraldırsınız.
+
+![Müsahibə mərhələləri irəlilədikcə namizədlərin sayı azalır, hər namizədə ayrılan vaxt isə artır.](images/p0143-08.png)
 
 Hansı mərhələyə qədər gəlməsindən asılı olmayaraq, hər namizədə yaxşı təcrübə yaşadın. İş axtarmaq stresslidir. Biri dəyişiklik istəyir, digəri işini itirib və ailəsini dolandırmalıdır. Kiməsə şirkətiniz özü müraciət edib və rolu ona təqdim etmək indi sizin vəzifənizdir. Hər addımda vaxtında, aydın, peşəkar və nəzakətli ünsiyyət qurun. Namizəd işi almasa belə, səbəbi anlamalı və gələcəkdə daha uyğun vakansiyaya müraciət etməkdən çəkinməməlidir.
 
@@ -289,7 +287,7 @@ Qərarınızı qeyd edin. Davam etməyəcəyiniz namizədə qısa, hörmətli ca
 
 Hörmətli Steve,
 
-Senior Android mühəndisi vəzifəsinə müraciət etdiyiniz üçün təşəkkür edirik. Təəssüf ki, bu dəfə növbəti mərhələyə keçmədiniz. Müraciətinizi bəyəndik, amma hazırda sahədə daha çox təcrübəsi olan birini axtarırıq.
+Android üzrə böyük mühəndis vəzifəsinə müraciət etdiyiniz üçün təşəkkür edirik. Təəssüf ki, bu dəfə növbəti mərhələyə keçmədiniz. Müraciətinizi bəyəndik, amma hazırda sahədə daha çox təcrübəsi olan birini axtarırıq.
 
 Şirkətimiz böyüyür. İl ərzində saytımızda başqa vakansiyalar da açılacaq. Yenidən müraciət etməyinizə şad olarıq.
 
@@ -348,7 +346,7 @@ _İnsanlarla ünsiyyət_ fəslindəki bacarıqlar burada da işləyir. Şifahi v
 - _Sükutu sezib kömək edin._ Cavab axtararkən ilişib qalıbsa, əlavə izah istəyib-istəmədiyini və ya birlikdə ucadan düşünməyin kömək edib-etməyəcəyini soruşun. Lazım gələrsə, başqa suala keçin.
 - _Sual və söhbətə yer verin._ Yaxşı müsahibə ikitərəflidir. «O sistemi necə qurduğunuzu danışın, maraqlı səslənir» kimi dəvətlə namizədə sizə də nəsə öyrətmək imkanı verin. Töhfə verə bildikcə özünə inamı artır.
 - _Qeyd aparın._ Bir gün və ya həftə ərzində çox müsahibə keçirirsinizsə, detalları qarışdırmaq asandır. Qısa qeydlər faktlara əsaslanan rəy verməyə kömək edir.
-- _Qeyri-şüuri qərəzi nəzərə alın._ Özümüzə bənzəyən insanları bəyənməyə meylliyik. Namizəd barədə təəssüratınızla yanaşı konkret suala verdiyi cavabı yazın. «Əladır, elə indi götürək» deməyə tələsməyin. Görüşlə qərar arasında vaxt qoyun və hər mərhələdə digər müsahibəçilərin müşahidələrinə baxın.
+- _Qeyri-şüuri qərəzi nəzərə alın._ Özümüzə bənzəyən insanları bəyənməyə meylliyik. Qeydlərdə öz təəssüratınız əvəzinə namizədin konkret suala verdiyi cavabı yazın. «Əladır, elə indi götürək» deməyə tələsməyin. Görüşlə qərar arasında vaxt qoyun və hər mərhələdə digər müsahibəçilərin müşahidələrinə baxın.
 - _Təcrübəli müsahibəçilərdən soruşun._ Kitabla kifayətlənməyin. Tanıdığınız insanların müsahibə aparmaq barədə tövsiyələrini öyrənin.
 
 #### Müsahibənin özü
@@ -394,7 +392,7 @@ Texniki məşq düzgün qurularsa faydalıdır. Pis qurularsa güclü stress yar
 
 #### Bunları edin
 
-- Problemi _birlikdə_ araşdırın. Siz susub namizədin əziyyət çəkməsinə baxmayın. Eyni komandada işlədiyinizi və mentorluq etdiyinizi düşünün. İlişəndə sual verin. Bəzi namizədlərin yüzlərlə müsahibə təcrübəsi var, digərləri senior olsalar belə cəmi bir neçə müsahibə görüblər.
+- Problemi _birlikdə_ araşdırın. Siz susub namizədin əziyyət çəkməsinə baxmayın. Eyni komandada işlədiyinizi və mentorluq etdiyinizi düşünün. İlişəndə sual verin. Bəzi namizədlərin yüzlərlə müsahibə təcrübəsi var, digərləri təcrübəli mühəndis olsalar belə cəmi bir neçə müsahibə görüblər.
 - Düzgün nəticəyə bir neçə yolla çatmaq mümkün olan məsələ seçin. İlkin kodu yazmaq sadə, birlikdə optimallaşdırmaq isə maraqlı olsun.
 - Namizədin həyəcanlı və adi iş mühitindən kənarda olduğunu nəzərə alın. Mehriban olun.
 
@@ -407,15 +405,15 @@ Texniki məşq düzgün qurularsa faydalıdır. Pis qurularsa güclü stress yar
 
 Kod yerinə sistem dizaynı məşqi də edə bilərsiniz. Lövhədə əlində telefon olan iki adam çəkin və birlikdə mesajlaşma tətbiqi layihələndirməyi təklif edin. Namizəd haradan başlayardı? Hansı dili seçərdi? Köhnə yazışmaları göstərmək lazım olsa, onları harada və necə saxlayardı?
 
-Namizədin fikrini izləyib rahat olduğu mövzuya dərindən baxın. Söhbət tarixçəsinin saxlanmasından danışanda əlaqəli verilənlər bazalarında təcrübəli olduğunu görürsünüzsə, birlikdə sxem düşünün. Bu, ona güclü tərəfini göstərmək, hər ikinizə isə maraqlı müzakirə aparmaq imkanı verir.
+Namizədin fikrini izləyib rahat olduğu mövzuya dərindən baxın. Söhbət tarixçəsinin saxlanmasından danışanda relyasion verilənlər bazalarında təcrübəli olduğunu görürsünüzsə, birlikdə sxem düşünün. Bu, ona güclü tərəfini göstərmək, hər ikinizə isə maraqlı müzakirə aparmaq imkanı verir.
 
 Plan hazırdırsa, müsahibəni keçirin. Təkbətək görüşdəki kimi təbii, açıq və mehriban olun. Qarşınızdakı adam gələcək həmkarınız ola bilər. Ona bacarığını göstərmək üçün şərait yaradın. Hətta bu rola uyğun gəlməsə də, gələcək vakansiyaya müraciət etməkdən çəkinməyəcəyi təcrübə yaşasın.
 
-İlk müsahibədən sonra siz və həmkarınız namizədin irəliləməli olub-olmadığını müəyyən edə bilməlisiniz. Hələ ciddi tərəddüdünüz varsa, müəllifin tövsiyəsi prosesi davam etdirməməkdir. Yalnız indiyədək gördüyünüzə əsasən işə götürməyi real saydığınız adamı irəli keçirin. Qalanlara vaxt ayırdıqları üçün qısa və hörmətli cavabı gecikdirməyin.
+İlk müsahibədən sonra siz və həmkarınız namizədin irəliləməli olub-olmadığını müəyyən edə bilməlisiniz. Hələ ciddi tərəddüdünüz varsa, prosesi burada bitirməyi tövsiyə edirəm. Yalnız indiyədək gördüyünüzə əsasən işə götürməyi real saydığınız adamı irəli keçirin. Qalanlara vaxt ayırdıqları üçün qısa və hörmətli cavabı gecikdirməyin.
 
 #### İstəyə bağlı texniki tapşırıq
 
-İlk müsahibədən sonra namizədə evdə görüb təhvil verəcəyi iş təklif edə bilərsiniz. Belə tapşırıqlar mübahisə doğursa da, bəzən faydalıdır. İstəyə bağlı olması vacibdir. Namizəd tanınmış şirkətlərdə senior vəzifələrdə çalışıbsa və ya GitHub-da fəal töhfə verdiyi layihələr bacarığını artıq göstərirsə, əlavə tapşırıq yeni məlumat verməyə bilər. Hətta sizinlə işləmək istəyini azalda bilər.
+İlk müsahibədən sonra namizədə evdə görüb təhvil verəcəyi iş təklif edə bilərsiniz. Belə tapşırıqlar mübahisə doğursa da, bəzən faydalıdır. İstəyə bağlı olması vacibdir. Namizəd tanınmış şirkətlərdə yüksək vəzifələrdə çalışıbsa və ya GitHub-da fəal töhfə verdiyi layihələr bacarığını artıq göstərirsə, əlavə tapşırıq yeni məlumat verməyə bilər. Hətta sizinlə işləmək istəyini azalda bilər.
 
 Başqa namizədlərdə proqramlaşdırma səviyyəsini anlamaq çətin ola bilər. Ev tapşırığı onlara müsahibəçinin çiyinləri üzərindən baxmadığı, tanış və rahat mühitdə işləmək imkanı verir. Xüsusən həyəcanlı namizədlər və yeni məzunlar bacarıqlarını daha yaxşı göstərə bilərlər.
 
@@ -463,7 +461,3 @@ Bu mərhələyə çatmaq üçün xeyli vaxt sərf etmisiniz. Namizədin təklifd
 - _Müsahibə prosesini necə aparmalı._ İlkin zəngdən son görüşə qədər mərhələləri öz şirkətinizdə tətbiq edə bilərsiniz.
 
 Bütün namizədlərlə hörmətlə davranmaq həm şirkətin, həm də sizin nüfuzunuza fayda verir. Prosesə vaxt ayırmadan yanlış namizəd seçsəniz, sonrakı problemləri də siz həll etməli olacaqsınız. Bu isə əsas məqsədiniz olan yaxşı texnologiya yaratmaqdan vaxt alır. İnsanlar şirkətdən öz istəkləri ilə də, məcburən də ayrılırlar. Növbəti fəsildə bundan danışacağıq.
-
-_Sağ ol, Mario, amma şahzadəmiz başqa qaladadır!_
-
-➤ _Toad_
